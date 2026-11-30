@@ -1,0 +1,40 @@
+#9994132	REDUCE cov: 5247 ft: 18527 corp: 7269/289Kb lim: 4096 exec/s: 18892 rss: 657Mb L: 6/3516 MS: 2 EraseBytes-ChangeByte-
+#10005203	REDUCE cov: 5247 ft: 18527 corp: 7269/289Kb lim: 4096 exec/s: 18913 rss: 657Mb L: 331/3516 MS: 1 EraseBytes-
+#10052564	REDUCE cov: 5247 ft: 18527 corp: 7269/289Kb lim: 4096 exec/s: 18895 rss: 657Mb L: 29/3516 MS: 1 EraseBytes-
+#10145075	REDUCE cov: 5248 ft: 18528 corp: 7270/289Kb lim: 4096 exec/s: 18892 rss: 657Mb L: 222/3516 MS: 1 InsertRepeatedBytes-
+#10161371	REDUCE cov: 5248 ft: 18528 corp: 7270/289Kb lim: 4096 exec/s: 18887 rss: 657Mb L: 178/3516 MS: 1 EraseBytes-
+#10172812	REDUCE cov: 5248 ft: 18528 corp: 7270/289Kb lim: 4096 exec/s: 18908 rss: 657Mb L: 29/3516 MS: 1 EraseBytes-
+#10176613	REDUCE cov: 5248 ft: 18528 corp: 7270/289Kb lim: 4096 exec/s: 18880 rss: 657Mb L: 34/3516 MS: 1 EraseBytes-
+#10268624	REDUCE cov: 5248 ft: 18528 corp: 7270/289Kb lim: 4096 exec/s: 18910 rss: 657Mb L: 87/3516 MS: 1 EraseBytes-
+#10270695	REDUCE cov: 5248 ft: 18528 corp: 7270/289Kb lim: 4096 exec/s: 18879 rss: 657Mb L: 43/3516 MS: 1 EraseBytes-
+#10276121	REDUCE cov: 5248 ft: 18528 corp: 7270/289Kb lim: 4096 exec/s: 18889 rss: 657Mb L: 172/3516 MS: 1 EraseBytes-
+#10321487	REDUCE cov: 5248 ft: 18528 corp: 7270/289Kb lim: 4096 exec/s: 18903 rss: 657Mb L: 27/3516 MS: 1 EraseBytes-
+#10442553	REDUCE cov: 5248 ft: 18528 corp: 7270/289Kb lim: 4096 exec/s: 18883 rss: 657Mb L: 247/3516 MS: 1 EraseBytes-
+#10465299	REDUCE cov: 5248 ft: 18528 corp: 7270/289Kb lim: 4096 exec/s: 18890 rss: 657Mb L: 85/3516 MS: 1 EraseBytes-
+#10576230	REDUCE cov: 5248 ft: 18528 corp: 7270/289Kb lim: 4096 exec/s: 18886 rss: 657Mb L: 108/3516 MS: 1 EraseBytes-
+#10656831	REDUCE cov: 5248 ft: 18528 corp: 7270/289Kb lim: 4096 exec/s: 18895 rss: 657Mb L: 79/3516 MS: 1 EraseBytes-
+#10670412	REDUCE cov: 5248 ft: 18528 corp: 7270/289Kb lim: 4096 exec/s: 18885 rss: 657Mb L: 150/3516 MS: 1 EraseBytes-
+#10738953	REDUCE cov: 5248 ft: 18528 corp: 7270/289Kb lim: 4096 exec/s: 18906 rss: 657Mb L: 48/3516 MS: 1 EraseBytes-
+#10784254	REDUCE cov: 5248 ft: 18528 corp: 7270/289Kb lim: 4096 exec/s: 18886 rss: 657Mb L: 53/3516 MS: 1 EraseBytes-
+#10806025	REDUCE cov: 5248 ft: 18528 corp: 7270/289Kb lim: 4096 exec/s: 18891 rss: 657Mb L: 215/3516 MS: 1 EraseBytes-
+#10819331	REDUCE cov: 5248 ft: 18528 corp: 7270/289Kb lim: 4096 exec/s: 18881 rss: 657Mb L: 150/3516 MS: 1 EraseBytes-
+#10847352	REDUCE cov: 5248 ft: 18528 corp: 7270/289Kb lim: 4096 exec/s: 18897 rss: 657Mb L: 68/3516 MS: 1 EraseBytes-
+#11080219	REDUCE cov: 5248 ft: 18528 corp: 7270/289Kb lim: 4096 exec/s: 18908 rss: 657Mb L: 1704/3516 MS: 2 ChangeBit-EraseBytes-
+	NEW_FUNC[1/6]: 0x5611bc8e7630  (/home/runner/work/pcp/pcp/pcp/fuzz/target/x86_64-unknown-linux-gnu/release/f1_messages+0x25f630) (BuildId: 21d824e3426a28412b3c55153fa327212dd7330a)
+	NEW_FUNC[2/6]: 0x5611bc8f78c0  (/home/runner/work/pcp/pcp/pcp/fuzz/target/x86_64-unknown-linux-gnu/release/f1_messages+0x26f8c0) (BuildId: 21d824e3426a28412b3c55153fa327212dd7330a)
+#11111005	NEW    cov: 5356 ft: 18678 corp: 7271/289Kb lim: 4096 exec/s: 18864 rss: 657Mb L: 83/3516 MS: 1 InsertRepeatedBytes-
+#11113161	REDUCE cov: 5356 ft: 18678 corp: 7271/289Kb lim: 4096 exec/s: 18867 rss: 657Mb L: 332/3516 MS: 1 EraseBytes-
+#11113582	REDUCE cov: 5356 ft: 18678 corp: 7271/289Kb lim: 4096 exec/s: 18868 rss: 657Mb L: 123/3516 MS: 1 EraseBytes-
+#11195153	REDUCE cov: 5356 ft: 18678 corp: 7271/289Kb lim: 4096 exec/s: 18878 rss: 657Mb L: 1606/3516 MS: 1 EraseBytes-
+#11286989	REDUCE cov: 5356 ft: 18678 corp: 7271/289Kb lim: 4096 exec/s: 18874 rss: 657Mb L: 279/3516 MS: 1 EraseBytes-
+#11299160	REDUCE cov: 5356 ft: 18678 corp: 7271/289Kb lim: 4096 exec/s: 18863 rss: 657Mb L: 417/3516 MS: 1 EraseBytes-
+#11309466	REDUCE cov: 5356 ft: 18678 corp: 7271/289Kb lim: 4096 exec/s: 18880 rss: 657Mb L: 37/3516 MS: 1 EraseBytes-
+#11328461	DONE   cov: 5356 ft: 18678 corp: 7271/289Kb lim: 4096 exec/s: 18849 rss: 657Mb
+###### Recommended dictionary. ######
+"\004\000" # Uses: 384121
+"accepted" # Uses: 314690
+"\377\377\377\377\376\377\377\377" # Uses: 170680
+"K\000\000\000\000\000\000\000" # Uses: 104919
+"input" # Uses: 33305
+###### End of recommended dictionary. ######
+Done 11328461 runs in 601 second(s)
