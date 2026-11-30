@@ -1,0 +1,40 @@
+   Compiling pcp v0.0.1 (/home/runner/work/pcp/pcp/pcp)
+   Compiling pcp-fuzz v0.0.0 (/home/runner/work/pcp/pcp/pcp/fuzz)
+    Finished `release` profile [optimized + partial debuginfo] target(s) in 1m 42s
+    Finished `release` profile [optimized + partial debuginfo] target(s) in 0.07s
+     Running `fuzz/target/x86_64-unknown-linux-gnu/release/f5_jobs -artifact_prefix=/home/runner/work/pcp/pcp/pcp/fuzz/artifacts/f5_jobs/ -max_total_time=900 -timeout=20 -rss_limit_mb=2048 fuzz/corpus/f5_jobs`
+INFO: Running with entropic power schedule (0xFF, 100).
+INFO: Seed: 893414599
+INFO: Loaded 1 modules   (1537 inline 8-bit counters): 1537 [0x55c212994bf0, 0x55c2129951f1), 
+INFO: Loaded 1 PC tables (1537 PCs): 1537 [0x55c2129951f8,0x55c21299b208), 
+INFO:     2815 files found in fuzz/corpus/f5_jobs
+INFO: -max_len is not provided; libFuzzer will not generate inputs larger than 4096 bytes
+INFO: seed corpus: files: 2815 min: 1b max: 2396b total: 719711b rss: 47Mb
+#2048	pulse  cov: 447 ft: 1406 corp: 377/16Kb exec/s: 43 rss: 86Mb
+#2816	INITED cov: 447 ft: 1461 corp: 395/26Kb exec/s: 58 rss: 140Mb
+#2842	REDUCE cov: 447 ft: 1461 corp: 395/26Kb lim: 1977 exec/s: 59 rss: 140Mb L: 47/1967 MS: 1 EraseBytes-
+#4096	pulse  cov: 447 ft: 1461 corp: 395/26Kb lim: 1987 exec/s: 85 rss: 144Mb
+#8192	pulse  cov: 447 ft: 1461 corp: 395/26Kb lim: 2027 exec/s: 146 rss: 154Mb
+#16384	pulse  cov: 447 ft: 1461 corp: 395/26Kb lim: 2101 exec/s: 224 rss: 167Mb
+#32768	pulse  cov: 447 ft: 1461 corp: 395/26Kb lim: 2266 exec/s: 252 rss: 193Mb
+#54408	REDUCE cov: 447 ft: 1461 corp: 395/26Kb lim: 2486 exec/s: 280 rss: 228Mb L: 18/1967 MS: 1 EraseBytes-
+#55564	REDUCE cov: 447 ft: 1461 corp: 395/26Kb lim: 2497 exec/s: 286 rss: 230Mb L: 44/1967 MS: 1 EraseBytes-
+#59275	REDUCE cov: 447 ft: 1461 corp: 395/26Kb lim: 2530 exec/s: 290 rss: 236Mb L: 1947/1947 MS: 1 EraseBytes-
+#65536	pulse  cov: 447 ft: 1461 corp: 395/26Kb lim: 2585 exec/s: 309 rss: 249Mb
+#83367	REDUCE cov: 447 ft: 1461 corp: 395/26Kb lim: 2761 exec/s: 289 rss: 277Mb L: 355/1947 MS: 2 ChangeBit-EraseBytes-
+#106011	REDUCE cov: 447 ft: 1461 corp: 395/26Kb lim: 2981 exec/s: 282 rss: 313Mb L: 44/1947 MS: 4 ChangeASCIIInt-ChangeASCIIInt-InsertRepeatedBytes-EraseBytes-
+#123307	NEW    cov: 447 ft: 1465 corp: 396/26Kb lim: 3146 exec/s: 279 rss: 344Mb L: 33/1947 MS: 1 ChangeBit-
+#130595	REDUCE cov: 447 ft: 1465 corp: 396/26Kb lim: 3212 exec/s: 285 rss: 357Mb L: 735/1947 MS: 3 EraseBytes-ChangeByte-CopyPart-
+#131072	pulse  cov: 447 ft: 1465 corp: 396/26Kb lim: 3212 exec/s: 281 rss: 359Mb
+#155046	REDUCE cov: 447 ft: 1465 corp: 396/26Kb lim: 3454 exec/s: 301 rss: 400Mb L: 57/1947 MS: 1 EraseBytes-
+#210221	REDUCE cov: 447 ft: 1465 corp: 396/26Kb lim: 3993 exec/s: 310 rss: 428Mb L: 439/1947 MS: 5 EraseBytes-ChangeASCIIInt-InsertByte-ChangeBit-InsertRepeatedBytes-
+#210942	REDUCE cov: 447 ft: 1465 corp: 396/26Kb lim: 3993 exec/s: 311 rss: 428Mb L: 157/1947 MS: 1 EraseBytes-
+#232993	REDUCE cov: 447 ft: 1465 corp: 396/26Kb lim: 4096 exec/s: 313 rss: 430Mb L: 551/1947 MS: 1 EraseBytes-
+#239359	REDUCE cov: 447 ft: 1465 corp: 396/26Kb lim: 4096 exec/s: 311 rss: 430Mb L: 61/1947 MS: 1 EraseBytes-
+#240507	REDUCE cov: 447 ft: 1465 corp: 396/26Kb lim: 4096 exec/s: 308 rss: 430Mb L: 1636/1947 MS: 3 CopyPart-ShuffleBytes-EraseBytes-
+#244453	REDUCE cov: 447 ft: 1465 corp: 396/26Kb lim: 4096 exec/s: 312 rss: 430Mb L: 74/1947 MS: 1 EraseBytes-
+#251359	REDUCE cov: 447 ft: 1465 corp: 396/26Kb lim: 4096 exec/s: 309 rss: 430Mb L: 327/1947 MS: 1 EraseBytes-
+#261595	REDUCE cov: 447 ft: 1465 corp: 396/26Kb lim: 4096 exec/s: 313 rss: 430Mb L: 71/1947 MS: 1 EraseBytes-
+#262144	pulse  cov: 447 ft: 1465 corp: 396/26Kb lim: 4096 exec/s: 311 rss: 430Mb
+#277825	DONE   cov: 447 ft: 1465 corp: 396/26Kb lim: 4096 exec/s: 308 rss: 430Mb
+Done 277825 runs in 901 second(s)
