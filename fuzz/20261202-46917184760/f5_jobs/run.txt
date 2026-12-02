@@ -1,0 +1,40 @@
+#145244	REDUCE cov: 447 ft: 1467 corp: 398/26Kb lim: 3270 exec/s: 489 rss: 381Mb L: 721/1863 MS: 1 EraseBytes-
+#149056	REDUCE cov: 447 ft: 1467 corp: 398/26Kb lim: 3303 exec/s: 491 rss: 389Mb L: 404/1863 MS: 2 CopyPart-EraseBytes-
+#215417	REDUCE cov: 447 ft: 1467 corp: 398/26Kb lim: 3963 exec/s: 525 rss: 429Mb L: 529/1863 MS: 1 EraseBytes-
+#262144	pulse  cov: 447 ft: 1467 corp: 398/26Kb lim: 4096 exec/s: 543 rss: 430Mb
+#268048	REDUCE cov: 447 ft: 1467 corp: 398/26Kb lim: 4096 exec/s: 543 rss: 430Mb L: 512/1863 MS: 1 EraseBytes-
+#273750	REDUCE cov: 447 ft: 1467 corp: 398/26Kb lim: 4096 exec/s: 547 rss: 430Mb L: 96/1863 MS: 1 EraseBytes-
+#290142	REDUCE cov: 447 ft: 1467 corp: 398/26Kb lim: 4096 exec/s: 552 rss: 430Mb L: 43/1863 MS: 2 ChangeASCIIInt-EraseBytes-
+#296084	REDUCE cov: 447 ft: 1467 corp: 398/26Kb lim: 4096 exec/s: 550 rss: 430Mb L: 94/1863 MS: 2 ChangeASCIIInt-EraseBytes-
+#380331	REDUCE cov: 447 ft: 1467 corp: 398/26Kb lim: 4096 exec/s: 556 rss: 430Mb L: 503/1863 MS: 2 EraseBytes-CopyPart-
+#381640	REDUCE cov: 447 ft: 1467 corp: 398/26Kb lim: 4096 exec/s: 557 rss: 430Mb L: 270/1863 MS: 4 ShuffleBytes-ChangeBinInt-ChangeByte-EraseBytes-
+#392117	REDUCE cov: 447 ft: 1467 corp: 398/26Kb lim: 4096 exec/s: 565 rss: 430Mb L: 1610/1863 MS: 2 ShuffleBytes-EraseBytes-
+#406078	REDUCE cov: 447 ft: 1467 corp: 398/26Kb lim: 4096 exec/s: 568 rss: 430Mb L: 428/1863 MS: 1 EraseBytes-
+#408414	REDUCE cov: 447 ft: 1467 corp: 398/26Kb lim: 4096 exec/s: 565 rss: 430Mb L: 394/1863 MS: 1 EraseBytes-
+#415266	REDUCE cov: 447 ft: 1467 corp: 398/26Kb lim: 4096 exec/s: 567 rss: 430Mb L: 265/1863 MS: 2 ChangeASCIIInt-EraseBytes-
+#430508	REDUCE cov: 447 ft: 1467 corp: 398/26Kb lim: 4096 exec/s: 569 rss: 430Mb L: 104/1863 MS: 2 ChangeBit-EraseBytes-
+#438324	REDUCE cov: 447 ft: 1467 corp: 398/26Kb lim: 4096 exec/s: 566 rss: 430Mb L: 427/1863 MS: 1 EraseBytes-
+#471120	REDUCE cov: 447 ft: 1467 corp: 398/26Kb lim: 4096 exec/s: 576 rss: 430Mb L: 114/1863 MS: 1 EraseBytes-
+#476392	REDUCE cov: 447 ft: 1467 corp: 398/26Kb lim: 4096 exec/s: 575 rss: 430Mb L: 383/1863 MS: 2 EraseBytes-CopyPart-
+#486963	REDUCE cov: 447 ft: 1467 corp: 398/26Kb lim: 4096 exec/s: 581 rss: 430Mb L: 362/1863 MS: 1 EraseBytes-
+#488290	REDUCE cov: 447 ft: 1467 corp: 398/26Kb lim: 4096 exec/s: 581 rss: 430Mb L: 424/1863 MS: 1 EraseBytes-
+#491753	REDUCE cov: 447 ft: 1467 corp: 398/26Kb lim: 4096 exec/s: 581 rss: 431Mb L: 385/1863 MS: 3 EraseBytes-EraseBytes-CopyPart-
+#499618	NEW    cov: 447 ft: 1469 corp: 399/26Kb lim: 4096 exec/s: 584 rss: 431Mb L: 289/1863 MS: 5 CopyPart-ChangeBinInt-ChangeBit-CopyPart-CopyPart-
+#503982	REDUCE cov: 447 ft: 1469 corp: 399/26Kb lim: 4096 exec/s: 589 rss: 431Mb L: 328/1863 MS: 4 InsertByte-EraseBytes-CopyPart-ShuffleBytes-
+#507948	REDUCE cov: 447 ft: 1469 corp: 399/26Kb lim: 4096 exec/s: 589 rss: 432Mb L: 1592/1863 MS: 1 EraseBytes-
+#510039	REDUCE cov: 447 ft: 1469 corp: 399/26Kb lim: 4096 exec/s: 591 rss: 432Mb L: 507/1863 MS: 1 EraseBytes-
+#510541	REDUCE cov: 447 ft: 1469 corp: 399/26Kb lim: 4096 exec/s: 589 rss: 432Mb L: 48/1863 MS: 2 ShuffleBytes-EraseBytes-
+#513067	REDUCE cov: 447 ft: 1469 corp: 399/26Kb lim: 4096 exec/s: 589 rss: 434Mb L: 40/1863 MS: 1 EraseBytes-
+#523643	REDUCE cov: 447 ft: 1469 corp: 399/26Kb lim: 4096 exec/s: 598 rss: 435Mb L: 383/1863 MS: 1 EraseBytes-
+#524288	pulse  cov: 447 ft: 1469 corp: 399/26Kb lim: 4096 exec/s: 599 rss: 435Mb
+#535325	REDUCE cov: 447 ft: 1469 corp: 399/26Kb lim: 4096 exec/s: 604 rss: 438Mb L: 807/1863 MS: 2 EraseBytes-CopyPart-
+#540587	REDUCE cov: 447 ft: 1469 corp: 399/26Kb lim: 4096 exec/s: 610 rss: 438Mb L: 360/1863 MS: 2 ShuffleBytes-EraseBytes-
+#543268	REDUCE cov: 447 ft: 1469 corp: 399/26Kb lim: 4096 exec/s: 613 rss: 438Mb L: 148/1863 MS: 1 EraseBytes-
+#544444	REDUCE cov: 447 ft: 1469 corp: 399/26Kb lim: 4096 exec/s: 614 rss: 438Mb L: 72/1863 MS: 1 EraseBytes-
+#548956	REDUCE cov: 447 ft: 1469 corp: 399/26Kb lim: 4096 exec/s: 616 rss: 438Mb L: 713/1863 MS: 2 ChangeBinInt-EraseBytes-
+#549498	REDUCE cov: 447 ft: 1469 corp: 399/26Kb lim: 4096 exec/s: 617 rss: 438Mb L: 505/1863 MS: 2 ChangeBit-EraseBytes-
+#555895	REDUCE cov: 447 ft: 1469 corp: 399/26Kb lim: 4096 exec/s: 617 rss: 442Mb L: 61/1863 MS: 2 CopyPart-EraseBytes-
+#558475	DONE   cov: 447 ft: 1469 corp: 399/26Kb lim: 4096 exec/s: 619 rss: 442Mb
+Done 558475 runs in 901 second(s)
+==5116==WARNING: ptrace appears to be blocked (is seccomp enabled?). LeakSanitizer may hang.
+==5116==Child exited with signal 42.
