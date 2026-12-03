@@ -1,0 +1,40 @@
+#227251	REDUCE cov: 447 ft: 1475 corp: 418/27Kb lim: 3956 exec/s: 584 rss: 432Mb L: 93/1863 MS: 1 EraseBytes-
+#234507	REDUCE cov: 447 ft: 1475 corp: 418/27Kb lim: 4022 exec/s: 599 rss: 432Mb L: 138/1863 MS: 1 EraseBytes-
+#241098	REDUCE cov: 447 ft: 1475 corp: 418/27Kb lim: 4077 exec/s: 596 rss: 432Mb L: 409/1863 MS: 1 EraseBytes-
+#241115	NEW    cov: 447 ft: 1476 corp: 419/27Kb lim: 4077 exec/s: 596 rss: 432Mb L: 33/1863 MS: 2 CopyPart-CopyPart-
+#245921	REDUCE cov: 447 ft: 1476 corp: 419/27Kb lim: 4096 exec/s: 601 rss: 432Mb L: 92/1863 MS: 1 EraseBytes-
+#262144	pulse  cov: 447 ft: 1476 corp: 419/27Kb lim: 4096 exec/s: 594 rss: 432Mb
+#272644	REDUCE cov: 447 ft: 1476 corp: 419/27Kb lim: 4096 exec/s: 607 rss: 432Mb L: 324/1863 MS: 3 CopyPart-ChangeASCIIInt-EraseBytes-
+#307127	REDUCE cov: 447 ft: 1476 corp: 419/27Kb lim: 4096 exec/s: 614 rss: 432Mb L: 135/1863 MS: 3 ChangeBit-ChangeASCIIInt-EraseBytes-
+#344378	REDUCE cov: 447 ft: 1476 corp: 419/27Kb lim: 4096 exec/s: 634 rss: 432Mb L: 132/1863 MS: 1 EraseBytes-
+#372975	REDUCE cov: 447 ft: 1476 corp: 419/27Kb lim: 4096 exec/s: 639 rss: 432Mb L: 42/1863 MS: 1 EraseBytes-
+#389076	REDUCE cov: 447 ft: 1476 corp: 419/27Kb lim: 4096 exec/s: 644 rss: 432Mb L: 75/1863 MS: 1 EraseBytes-
+#402232	REDUCE cov: 448 ft: 1478 corp: 420/27Kb lim: 4096 exec/s: 654 rss: 432Mb L: 35/1863 MS: 1 CrossOver-
+#420258	NEW    cov: 448 ft: 1480 corp: 421/27Kb lim: 4096 exec/s: 668 rss: 432Mb L: 62/1863 MS: 1 CopyPart-
+#421849	REDUCE cov: 448 ft: 1480 corp: 421/27Kb lim: 4096 exec/s: 670 rss: 432Mb L: 748/1863 MS: 1 EraseBytes-
+#431201	REDUCE cov: 448 ft: 1480 corp: 421/27Kb lim: 4096 exec/s: 675 rss: 432Mb L: 500/1863 MS: 2 InsertByte-EraseBytes-
+#434914	REDUCE cov: 448 ft: 1480 corp: 421/27Kb lim: 4096 exec/s: 676 rss: 432Mb L: 321/1863 MS: 3 ChangeBinInt-ChangeBit-EraseBytes-
+#440520	REDUCE cov: 448 ft: 1480 corp: 421/27Kb lim: 4096 exec/s: 675 rss: 432Mb L: 59/1863 MS: 1 EraseBytes-
+#440559	REDUCE cov: 448 ft: 1480 corp: 421/27Kb lim: 4096 exec/s: 675 rss: 432Mb L: 95/1863 MS: 4 ChangeASCIIInt-EraseBytes-ChangeByte-CopyPart-
+#440801	REDUCE cov: 448 ft: 1481 corp: 422/27Kb lim: 4096 exec/s: 676 rss: 432Mb L: 64/1863 MS: 2 PersAutoDict-InsertByte- DE: "\376\377\377\305"-
+#448703	REDUCE cov: 448 ft: 1481 corp: 422/27Kb lim: 4096 exec/s: 669 rss: 432Mb L: 31/1863 MS: 2 CopyPart-EraseBytes-
+#461859	REDUCE cov: 448 ft: 1481 corp: 422/27Kb lim: 4096 exec/s: 674 rss: 432Mb L: 234/1863 MS: 1 EraseBytes-
+#497690	REDUCE cov: 448 ft: 1481 corp: 422/27Kb lim: 4096 exec/s: 678 rss: 432Mb L: 58/1863 MS: 1 EraseBytes-
+#504308	REDUCE cov: 448 ft: 1481 corp: 422/27Kb lim: 4096 exec/s: 677 rss: 432Mb L: 64/1863 MS: 3 ChangeASCIIInt-ChangeASCIIInt-EraseBytes-
+#511044	REDUCE cov: 448 ft: 1481 corp: 422/27Kb lim: 4096 exec/s: 675 rss: 432Mb L: 57/1863 MS: 1 EraseBytes-
+#513925	REDUCE cov: 448 ft: 1481 corp: 422/27Kb lim: 4096 exec/s: 673 rss: 432Mb L: 61/1863 MS: 1 EraseBytes-
+#524288	pulse  cov: 448 ft: 1481 corp: 422/27Kb lim: 4096 exec/s: 679 rss: 432Mb
+#537481	REDUCE cov: 448 ft: 1481 corp: 422/27Kb lim: 4096 exec/s: 684 rss: 432Mb L: 90/1863 MS: 1 EraseBytes-
+#544170	REDUCE cov: 448 ft: 1481 corp: 422/27Kb lim: 4096 exec/s: 692 rss: 432Mb L: 31/1863 MS: 4 ChangeBinInt-ChangeASCIIInt-EraseBytes-InsertByte-
+#549202	REDUCE cov: 448 ft: 1481 corp: 422/27Kb lim: 4096 exec/s: 690 rss: 432Mb L: 280/1863 MS: 2 ShuffleBytes-EraseBytes-
+#549673	REDUCE cov: 448 ft: 1481 corp: 422/27Kb lim: 4096 exec/s: 691 rss: 432Mb L: 498/1863 MS: 1 EraseBytes-
+#566710	REDUCE cov: 448 ft: 1481 corp: 422/27Kb lim: 4096 exec/s: 676 rss: 433Mb L: 29/1863 MS: 2 CopyPart-EraseBytes-
+#570583	REDUCE cov: 448 ft: 1481 corp: 422/27Kb lim: 4096 exec/s: 669 rss: 433Mb L: 1860/1860 MS: 3 CMP-EraseBytes-CopyPart- DE: "\001\000\000\000"-
+#588666	REDUCE cov: 448 ft: 1481 corp: 422/27Kb lim: 4096 exec/s: 668 rss: 433Mb L: 32/1860 MS: 3 ChangeASCIIInt-ShuffleBytes-EraseBytes-
+#608491	DONE   cov: 448 ft: 1481 corp: 422/27Kb lim: 4096 exec/s: 675 rss: 433Mb
+###### Recommended dictionary. ######
+"\376\377\377\305" # Uses: 21749
+"!=" # Uses: 19710
+"\001\000\000\000" # Uses: 1099
+###### End of recommended dictionary. ######
+Done 608491 runs in 901 second(s)
