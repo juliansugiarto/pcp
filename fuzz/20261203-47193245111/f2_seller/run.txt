@@ -1,0 +1,40 @@
+#188291	REDUCE cov: 3750 ft: 14669 corp: 1819/169Kb lim: 4096 exec/s: 403 rss: 529Mb L: 31/3367 MS: 2 ChangeBit-EraseBytes-
+#188500	NEW    cov: 3750 ft: 14670 corp: 1820/169Kb lim: 4096 exec/s: 402 rss: 529Mb L: 184/3367 MS: 4 InsertRepeatedBytes-ChangeBit-CopyPart-CopyPart-
+#191261	NEW    cov: 3750 ft: 14671 corp: 1821/170Kb lim: 4096 exec/s: 403 rss: 529Mb L: 711/3367 MS: 1 CopyPart-
+#192262	REDUCE cov: 3750 ft: 14671 corp: 1821/170Kb lim: 4096 exec/s: 403 rss: 529Mb L: 77/3367 MS: 1 EraseBytes-
+#192413	REDUCE cov: 3750 ft: 14671 corp: 1821/170Kb lim: 4096 exec/s: 403 rss: 530Mb L: 26/3367 MS: 1 EraseBytes-
+#193035	REDUCE cov: 3750 ft: 14671 corp: 1821/170Kb lim: 4096 exec/s: 403 rss: 530Mb L: 295/3367 MS: 2 ChangeBinInt-EraseBytes-
+#195167	REDUCE cov: 3750 ft: 14671 corp: 1821/170Kb lim: 4096 exec/s: 403 rss: 530Mb L: 429/3367 MS: 2 CMP-EraseBytes- DE: "\377\377\003A\251\237Ox"-
+#196528	REDUCE cov: 3750 ft: 14671 corp: 1821/170Kb lim: 4096 exec/s: 403 rss: 530Mb L: 63/3367 MS: 1 EraseBytes-
+#197159	REDUCE cov: 3750 ft: 14671 corp: 1821/169Kb lim: 4096 exec/s: 403 rss: 530Mb L: 1836/3367 MS: 1 EraseBytes-
+#198409	REDUCE cov: 3750 ft: 14671 corp: 1821/169Kb lim: 4096 exec/s: 403 rss: 530Mb L: 256/3367 MS: 5 InsertRepeatedBytes-ChangeByte-PersAutoDict-InsertRepeatedBytes-EraseBytes- DE: "\377\377\003A\251\237Ox"-
+#200714	REDUCE cov: 3750 ft: 14671 corp: 1821/169Kb lim: 4096 exec/s: 403 rss: 530Mb L: 74/3367 MS: 5 ChangeBit-EraseBytes-ChangeBit-ChangeByte-CopyPart-
+#205066	REDUCE cov: 3750 ft: 14671 corp: 1821/168Kb lim: 4096 exec/s: 402 rss: 530Mb L: 132/3367 MS: 2 InsertRepeatedBytes-EraseBytes-
+#206772	REDUCE cov: 3750 ft: 14671 corp: 1821/168Kb lim: 4096 exec/s: 403 rss: 530Mb L: 6/3367 MS: 1 EraseBytes-
+#208748	REDUCE cov: 3750 ft: 14671 corp: 1821/168Kb lim: 4096 exec/s: 402 rss: 530Mb L: 26/3367 MS: 1 EraseBytes-
+#211074	NEW    cov: 3750 ft: 14673 corp: 1822/172Kb lim: 4096 exec/s: 402 rss: 530Mb L: 3367/3367 MS: 1 CopyPart-
+#211230	REDUCE cov: 3750 ft: 14673 corp: 1822/172Kb lim: 4096 exec/s: 403 rss: 530Mb L: 104/3367 MS: 1 EraseBytes-
+#211788	NEW    cov: 3750 ft: 14674 corp: 1823/172Kb lim: 4096 exec/s: 403 rss: 530Mb L: 649/3367 MS: 3 CrossOver-CrossOver-CopyPart-
+#213294	REDUCE cov: 3750 ft: 14674 corp: 1823/172Kb lim: 4096 exec/s: 403 rss: 530Mb L: 226/3367 MS: 1 EraseBytes-
+#215445	REDUCE cov: 3750 ft: 14674 corp: 1823/172Kb lim: 4096 exec/s: 402 rss: 530Mb L: 399/3367 MS: 1 EraseBytes-
+#215598	REDUCE cov: 3750 ft: 14674 corp: 1823/172Kb lim: 4096 exec/s: 402 rss: 530Mb L: 569/3367 MS: 3 CopyPart-ChangeBit-EraseBytes-
+#216419	REDUCE cov: 3750 ft: 14674 corp: 1823/172Kb lim: 4096 exec/s: 403 rss: 530Mb L: 27/3367 MS: 1 EraseBytes-
+#217075	REDUCE cov: 3750 ft: 14674 corp: 1823/172Kb lim: 4096 exec/s: 402 rss: 530Mb L: 19/3367 MS: 1 EraseBytes-
+#221656	REDUCE cov: 3750 ft: 14674 corp: 1823/172Kb lim: 4096 exec/s: 403 rss: 530Mb L: 245/3367 MS: 1 EraseBytes-
+#221782	REDUCE cov: 3750 ft: 14674 corp: 1823/172Kb lim: 4096 exec/s: 403 rss: 530Mb L: 30/3367 MS: 1 EraseBytes-
+#225698	REDUCE cov: 3750 ft: 14674 corp: 1823/172Kb lim: 4096 exec/s: 403 rss: 530Mb L: 14/3367 MS: 1 EraseBytes-
+#226244	REDUCE cov: 3750 ft: 14674 corp: 1823/172Kb lim: 4096 exec/s: 403 rss: 530Mb L: 26/3367 MS: 1 EraseBytes-
+#228770	REDUCE cov: 3750 ft: 14674 corp: 1823/172Kb lim: 4096 exec/s: 402 rss: 530Mb L: 324/3367 MS: 1 EraseBytes-
+#230736	REDUCE cov: 3750 ft: 14674 corp: 1823/172Kb lim: 4096 exec/s: 402 rss: 530Mb L: 57/3367 MS: 1 EraseBytes-
+#230897	REDUCE cov: 3750 ft: 14674 corp: 1823/172Kb lim: 4096 exec/s: 402 rss: 530Mb L: 579/3367 MS: 1 EraseBytes-
+#233154	REDUCE cov: 3750 ft: 14674 corp: 1823/172Kb lim: 4096 exec/s: 402 rss: 531Mb L: 143/3367 MS: 2 ChangeASCIIInt-EraseBytes-
+#240691	REDUCE cov: 3750 ft: 14689 corp: 1824/174Kb lim: 4096 exec/s: 402 rss: 531Mb L: 1585/3367 MS: 2 ChangeByte-CopyPart-
+#241956	DONE   cov: 3750 ft: 14689 corp: 1824/174Kb lim: 4096 exec/s: 402 rss: 531Mb
+###### Recommended dictionary. ######
+"\377\377\377\377" # Uses: 5071
+"mandate" # Uses: 4672
+"\377\377\377\377\377\377\377\017" # Uses: 4368
+"\000\030\205\300\016v\026\216" # Uses: 3855
+"\377\377\003A\251\237Ox" # Uses: 771
+###### End of recommended dictionary. ######
+Done 241956 runs in 601 second(s)
