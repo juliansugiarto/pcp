@@ -1,0 +1,40 @@
+#9188383	REDUCE cov: 5409 ft: 19020 corp: 7406/309Kb lim: 4096 exec/s: 18450 rss: 672Mb L: 84/3655 MS: 1 EraseBytes-
+#9198709	REDUCE cov: 5409 ft: 19020 corp: 7406/309Kb lim: 4096 exec/s: 18434 rss: 672Mb L: 33/3655 MS: 1 EraseBytes-
+#9283390	REDUCE cov: 5409 ft: 19020 corp: 7406/309Kb lim: 4096 exec/s: 18456 rss: 672Mb L: 34/3655 MS: 1 EraseBytes-
+#9303147	REDUCE cov: 5409 ft: 19020 corp: 7406/309Kb lim: 4096 exec/s: 18458 rss: 672Mb L: 170/3655 MS: 2 ShuffleBytes-EraseBytes-
+#9335500	REDUCE cov: 5409 ft: 19020 corp: 7406/309Kb lim: 4096 exec/s: 18449 rss: 672Mb L: 86/3655 MS: 3 ChangeBit-ChangeASCIIInt-EraseBytes-
+#9345391	REDUCE cov: 5409 ft: 19020 corp: 7406/309Kb lim: 4096 exec/s: 18432 rss: 672Mb L: 27/3655 MS: 1 EraseBytes-
+#9453208	REDUCE cov: 5409 ft: 19020 corp: 7406/309Kb lim: 4096 exec/s: 18463 rss: 672Mb L: 202/3655 MS: 2 ChangeByte-EraseBytes-
+#9461564	REDUCE cov: 5409 ft: 19020 corp: 7406/309Kb lim: 4096 exec/s: 18443 rss: 672Mb L: 30/3655 MS: 1 EraseBytes-
+#9572429	REDUCE cov: 5409 ft: 19020 corp: 7406/308Kb lim: 4096 exec/s: 18479 rss: 672Mb L: 1844/3655 MS: 5 ShuffleBytes-ChangeBinInt-ChangeBinInt-EraseBytes-CopyPart-
+#9708295	REDUCE cov: 5409 ft: 19020 corp: 7406/308Kb lim: 4096 exec/s: 18456 rss: 672Mb L: 3620/3638 MS: 1 EraseBytes-
+#9751986	REDUCE cov: 5409 ft: 19020 corp: 7406/308Kb lim: 4096 exec/s: 18469 rss: 672Mb L: 26/3638 MS: 1 EraseBytes-
+#9771432	REDUCE cov: 5409 ft: 19020 corp: 7406/308Kb lim: 4096 exec/s: 18471 rss: 672Mb L: 44/3638 MS: 1 EraseBytes-
+#9782578	REDUCE cov: 5409 ft: 19020 corp: 7406/308Kb lim: 4096 exec/s: 18457 rss: 672Mb L: 41/3638 MS: 1 EraseBytes-
+#9809085	REDUCE cov: 5409 ft: 19020 corp: 7406/308Kb lim: 4096 exec/s: 18472 rss: 672Mb L: 161/3638 MS: 2 ChangeASCIIInt-EraseBytes-
+#9850621	REDUCE cov: 5409 ft: 19020 corp: 7406/308Kb lim: 4096 exec/s: 18481 rss: 672Mb L: 369/3638 MS: 1 EraseBytes-
+#9874142	REDUCE cov: 5409 ft: 19020 corp: 7406/308Kb lim: 4096 exec/s: 18456 rss: 672Mb L: 153/3638 MS: 1 EraseBytes-
+#9960503	REDUCE cov: 5409 ft: 19021 corp: 7407/312Kb lim: 4096 exec/s: 18411 rss: 672Mb L: 3292/3638 MS: 1 CopyPart-
+#10062699	REDUCE cov: 5409 ft: 19021 corp: 7407/312Kb lim: 4096 exec/s: 18429 rss: 672Mb L: 33/3638 MS: 1 EraseBytes-
+#10228115	REDUCE cov: 5409 ft: 19021 corp: 7407/312Kb lim: 4096 exec/s: 18429 rss: 672Mb L: 54/3638 MS: 1 EraseBytes-
+#10233251	REDUCE cov: 5409 ft: 19021 corp: 7407/312Kb lim: 4096 exec/s: 18438 rss: 672Mb L: 38/3638 MS: 1 EraseBytes-
+#10305177	NEW    cov: 5409 ft: 19023 corp: 7408/312Kb lim: 4096 exec/s: 18435 rss: 672Mb L: 41/3638 MS: 1 CrossOver-
+#10307254	REDUCE cov: 5409 ft: 19023 corp: 7408/311Kb lim: 4096 exec/s: 18438 rss: 672Mb L: 1534/3638 MS: 2 PersAutoDict-EraseBytes- DE: "request"-
+#10328620	REDUCE cov: 5409 ft: 19023 corp: 7408/311Kb lim: 4096 exec/s: 18443 rss: 672Mb L: 49/3638 MS: 1 EraseBytes-
+#10354201	REDUCE cov: 5409 ft: 19023 corp: 7408/311Kb lim: 4096 exec/s: 18423 rss: 672Mb L: 25/3638 MS: 1 EraseBytes-
+#10368979	REDUCE cov: 5409 ft: 19023 corp: 7408/311Kb lim: 4096 exec/s: 18450 rss: 672Mb L: 1473/3638 MS: 3 InsertRepeatedBytes-ChangeByte-EraseBytes-
+#10616371	REDUCE cov: 5409 ft: 19023 corp: 7408/311Kb lim: 4096 exec/s: 18463 rss: 672Mb L: 34/3638 MS: 2 ShuffleBytes-EraseBytes-
+#10690164	REDUCE cov: 5409 ft: 19023 corp: 7408/311Kb lim: 4096 exec/s: 18463 rss: 672Mb L: 49/3638 MS: 3 ChangeASCIIInt-ChangeASCIIInt-EraseBytes-
+#10704920	REDUCE cov: 5409 ft: 19023 corp: 7408/311Kb lim: 4096 exec/s: 18456 rss: 672Mb L: 120/3638 MS: 1 EraseBytes-
+#10778727	REDUCE cov: 5409 ft: 19023 corp: 7408/311Kb lim: 4096 exec/s: 18456 rss: 672Mb L: 25/3638 MS: 2 ShuffleBytes-EraseBytes-
+#10854808	REDUCE cov: 5409 ft: 19023 corp: 7408/311Kb lim: 4096 exec/s: 18460 rss: 672Mb L: 104/3638 MS: 1 EraseBytes-
+#10886484	REDUCE cov: 5409 ft: 19023 corp: 7408/311Kb lim: 4096 exec/s: 18482 rss: 672Mb L: 104/3638 MS: 1 EraseBytes-
+#10895595	REDUCE cov: 5409 ft: 19023 corp: 7408/311Kb lim: 4096 exec/s: 18467 rss: 672Mb L: 1326/3638 MS: 1 EraseBytes-
+#10910533	REDUCE cov: 5409 ft: 19023 corp: 7408/311Kb lim: 4096 exec/s: 18461 rss: 672Mb L: 222/3638 MS: 3 InsertByte-ShuffleBytes-EraseBytes-
+#11095708	DONE   cov: 5409 ft: 19023 corp: 7408/311Kb lim: 4096 exec/s: 18462 rss: 672Mb
+###### Recommended dictionary. ######
+"started_aed_att@" # Uses: 551466
+"\376\377\377\373" # Uses: 185629
+"request" # Uses: 94101
+###### End of recommended dictionary. ######
+Done 11095708 runs in 601 second(s)
