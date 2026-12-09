@@ -1,0 +1,40 @@
+#9349733	REDUCE cov: 5409 ft: 19028 corp: 7387/309Kb lim: 4096 exec/s: 18551 rss: 680Mb L: 55/3638 MS: 1 EraseBytes-
+#9351134	REDUCE cov: 5409 ft: 19028 corp: 7387/309Kb lim: 4096 exec/s: 18553 rss: 680Mb L: 394/3638 MS: 1 EraseBytes-
+#9419895	REDUCE cov: 5409 ft: 19028 corp: 7387/309Kb lim: 4096 exec/s: 18579 rss: 680Mb L: 170/3638 MS: 1 EraseBytes-
+#9464561	REDUCE cov: 5409 ft: 19028 corp: 7387/309Kb lim: 4096 exec/s: 18557 rss: 680Mb L: 52/3638 MS: 1 EraseBytes-
+#9633615	REDUCE cov: 5409 ft: 19028 corp: 7387/309Kb lim: 4096 exec/s: 18561 rss: 680Mb L: 37/3638 MS: 4 ShuffleBytes-EraseBytes-ChangeASCIIInt-CMP- DE: "buyer"-
+#9885673	REDUCE cov: 5409 ft: 19028 corp: 7387/309Kb lim: 4096 exec/s: 18582 rss: 680Mb L: 2200/3638 MS: 3 PersAutoDict-ChangeASCIIInt-EraseBytes- DE: "mandate_spent_msat"-
+#9903434	REDUCE cov: 5409 ft: 19028 corp: 7387/309Kb lim: 4096 exec/s: 18580 rss: 680Mb L: 28/3638 MS: 1 EraseBytes-
+#10022655	REDUCE cov: 5409 ft: 19028 corp: 7387/309Kb lim: 4096 exec/s: 18594 rss: 680Mb L: 29/3638 MS: 1 EraseBytes-
+#10025161	REDUCE cov: 5409 ft: 19028 corp: 7387/309Kb lim: 4096 exec/s: 18599 rss: 680Mb L: 135/3638 MS: 1 EraseBytes-
+#10219622	REDUCE cov: 5409 ft: 19028 corp: 7387/309Kb lim: 4096 exec/s: 18614 rss: 680Mb L: 51/3638 MS: 1 EraseBytes-
+#10220724	REDUCE cov: 5409 ft: 19028 corp: 7387/309Kb lim: 4096 exec/s: 18616 rss: 680Mb L: 166/3638 MS: 2 ChangeASCIIInt-EraseBytes-
+#10295246	REDUCE cov: 5409 ft: 19028 corp: 7387/309Kb lim: 4096 exec/s: 18617 rss: 680Mb L: 177/3638 MS: 2 ShuffleBytes-EraseBytes-
+#10488108	REDUCE cov: 5409 ft: 19028 corp: 7387/309Kb lim: 4096 exec/s: 18628 rss: 680Mb L: 2752/3638 MS: 2 CopyPart-EraseBytes-
+#10489520	REDUCE cov: 5409 ft: 19028 corp: 7387/309Kb lim: 4096 exec/s: 18631 rss: 680Mb L: 84/3638 MS: 2 InsertByte-EraseBytes-
+#10557051	REDUCE cov: 5409 ft: 19028 corp: 7387/309Kb lim: 4096 exec/s: 18619 rss: 680Mb L: 31/3638 MS: 1 EraseBytes-
+#10664458	REDUCE cov: 5409 ft: 19028 corp: 7387/309Kb lim: 4096 exec/s: 18644 rss: 680Mb L: 13/3638 MS: 2 EraseBytes-CMP- DE: "schema"-
+	NEW_FUNC[1/1]: 0x5644e26017e0  (/home/runner/work/pcp/pcp/pcp/fuzz/target/x86_64-unknown-linux-gnu/release/f1_messages+0x2747e0) (BuildId: 4c272678421b861e796a1ffc0be526ee200e8094)
+#10735484	NEW    cov: 5416 ft: 19035 corp: 7388/309Kb lim: 4096 exec/s: 18637 rss: 680Mb L: 23/3638 MS: 1 PersAutoDict- DE: "input"-
+#10743220	REDUCE cov: 5416 ft: 19035 corp: 7388/309Kb lim: 4096 exec/s: 18619 rss: 680Mb L: 80/3638 MS: 1 EraseBytes-
+	NEW_FUNC[1/1]: 0x5644e269af80  (/home/runner/work/pcp/pcp/pcp/fuzz/target/x86_64-unknown-linux-gnu/release/f1_messages+0x30df80) (BuildId: 4c272678421b861e796a1ffc0be526ee200e8094)
+#10761721	REDUCE cov: 5425 ft: 19049 corp: 7389/309Kb lim: 4096 exec/s: 18618 rss: 680Mb L: 59/3638 MS: 1 PersAutoDict- DE: "mandate_spent_msat"-
+#10848612	NEW    cov: 5425 ft: 19054 corp: 7390/309Kb lim: 4096 exec/s: 18640 rss: 680Mb L: 53/3638 MS: 1 CopyPart-
+#10853948	REDUCE cov: 5425 ft: 19054 corp: 7390/309Kb lim: 4096 exec/s: 18617 rss: 680Mb L: 147/3638 MS: 1 EraseBytes-
+#10901164	REDUCE cov: 5425 ft: 19054 corp: 7390/309Kb lim: 4096 exec/s: 18634 rss: 680Mb L: 53/3638 MS: 1 EraseBytes-
+#10914990	NEW    cov: 5426 ft: 19055 corp: 7391/309Kb lim: 4096 exec/s: 18531 rss: 680Mb L: 227/3638 MS: 1 ChangeByte-
+#10934341	REDUCE cov: 5426 ft: 19055 corp: 7391/309Kb lim: 4096 exec/s: 18532 rss: 680Mb L: 70/3638 MS: 1 EraseBytes-
+#10934527	REDUCE cov: 5426 ft: 19055 corp: 7391/309Kb lim: 4096 exec/s: 18533 rss: 680Mb L: 73/3638 MS: 1 EraseBytes-
+#10970439	REDUCE cov: 5426 ft: 19055 corp: 7391/309Kb lim: 4096 exec/s: 18531 rss: 680Mb L: 1941/3638 MS: 2 CopyPart-EraseBytes-
+#11062185	REDUCE cov: 5426 ft: 19055 corp: 7391/309Kb lim: 4096 exec/s: 18529 rss: 680Mb L: 88/3638 MS: 1 EraseBytes-
+#11097036	REDUCE cov: 5426 ft: 19055 corp: 7391/309Kb lim: 4096 exec/s: 18525 rss: 680Mb L: 74/3638 MS: 1 EraseBytes-
+#11119231	DONE   cov: 5426 ft: 19055 corp: 7391/309Kb lim: 4096 exec/s: 18501 rss: 680Mb
+###### Recommended dictionary. ######
+"price_msat" # Uses: 381728
+"mandatedat" # Uses: 225890
+"mandate_spent_msat" # Uses: 158173
+"input" # Uses: 66691
+"buyer" # Uses: 25417
+"schema" # Uses: 6990
+###### End of recommended dictionary. ######
+Done 11119231 runs in 601 second(s)
