@@ -1,0 +1,40 @@
+#5354979	REDUCE cov: 5427 ft: 19058 corp: 7418/309Kb lim: 4096 exec/s: 12225 rss: 601Mb L: 149/3638 MS: 1 EraseBytes-
+#5402695	REDUCE cov: 5427 ft: 19058 corp: 7418/309Kb lim: 4096 exec/s: 12223 rss: 601Mb L: 256/3638 MS: 1 EraseBytes-
+#5453681	REDUCE cov: 5427 ft: 19058 corp: 7418/309Kb lim: 4096 exec/s: 12227 rss: 601Mb L: 37/3638 MS: 1 EraseBytes-
+#5549903	REDUCE cov: 5427 ft: 19058 corp: 7418/309Kb lim: 4096 exec/s: 12224 rss: 601Mb L: 152/3638 MS: 2 CopyPart-EraseBytes-
+#5625649	REDUCE cov: 5427 ft: 19058 corp: 7418/309Kb lim: 4096 exec/s: 12229 rss: 602Mb L: 42/3638 MS: 1 EraseBytes-
+#5724458	REDUCE cov: 5427 ft: 19058 corp: 7418/309Kb lim: 4096 exec/s: 12231 rss: 602Mb L: 411/3638 MS: 4 ChangeASCIIInt-ChangeASCIIInt-ChangeByte-EraseBytes-
+#5729414	REDUCE cov: 5427 ft: 19058 corp: 7418/309Kb lim: 4096 exec/s: 12242 rss: 602Mb L: 26/3638 MS: 1 EraseBytes-
+#5745376	REDUCE cov: 5427 ft: 19058 corp: 7418/309Kb lim: 4096 exec/s: 12224 rss: 603Mb L: 353/3638 MS: 2 ChangeASCIIInt-EraseBytes-
+#5819182	REDUCE cov: 5427 ft: 19058 corp: 7418/309Kb lim: 4096 exec/s: 12225 rss: 603Mb L: 23/3638 MS: 1 EraseBytes-
+#5828113	REDUCE cov: 5427 ft: 19058 corp: 7418/309Kb lim: 4096 exec/s: 12243 rss: 603Mb L: 40/3638 MS: 1 EraseBytes-
+#5897350	REDUCE cov: 5427 ft: 19058 corp: 7418/309Kb lim: 4096 exec/s: 12235 rss: 603Mb L: 156/3638 MS: 2 CopyPart-EraseBytes-
+#5911556	REDUCE cov: 5427 ft: 19058 corp: 7418/309Kb lim: 4096 exec/s: 12239 rss: 603Mb L: 144/3638 MS: 1 EraseBytes-
+#6145552	REDUCE cov: 5427 ft: 19058 corp: 7418/309Kb lim: 4096 exec/s: 12266 rss: 606Mb L: 41/3638 MS: 1 EraseBytes-
+#6217388	REDUCE cov: 5427 ft: 19058 corp: 7418/309Kb lim: 4096 exec/s: 12263 rss: 606Mb L: 29/3638 MS: 1 EraseBytes-
+#6277704	REDUCE cov: 5427 ft: 19058 corp: 7418/309Kb lim: 4096 exec/s: 12261 rss: 606Mb L: 3204/3638 MS: 1 EraseBytes-
+#6313415	REDUCE cov: 5427 ft: 19058 corp: 7418/309Kb lim: 4096 exec/s: 12259 rss: 606Mb L: 1736/3638 MS: 1 EraseBytes-
+#6395052	REDUCE cov: 5427 ft: 19058 corp: 7418/309Kb lim: 4096 exec/s: 12251 rss: 606Mb L: 1104/3638 MS: 2 ChangeASCIIInt-EraseBytes-
+#6434798	REDUCE cov: 5427 ft: 19058 corp: 7418/309Kb lim: 4096 exec/s: 12256 rss: 606Mb L: 26/3638 MS: 1 EraseBytes-
+#6435425	REDUCE cov: 5427 ft: 19058 corp: 7418/309Kb lim: 4096 exec/s: 12257 rss: 606Mb L: 144/3638 MS: 2 ShuffleBytes-EraseBytes-
+#6471896	REDUCE cov: 5427 ft: 19058 corp: 7418/309Kb lim: 4096 exec/s: 12257 rss: 606Mb L: 400/3638 MS: 1 EraseBytes-
+#6497092	REDUCE cov: 5427 ft: 19058 corp: 7418/309Kb lim: 4096 exec/s: 12258 rss: 606Mb L: 60/3638 MS: 1 EraseBytes-
+#6586043	REDUCE cov: 5427 ft: 19058 corp: 7418/309Kb lim: 4096 exec/s: 12264 rss: 606Mb L: 43/3638 MS: 1 EraseBytes-
+#6674689	REDUCE cov: 5427 ft: 19058 corp: 7418/309Kb lim: 4096 exec/s: 12269 rss: 606Mb L: 218/3638 MS: 1 EraseBytes-
+#6676705	REDUCE cov: 5427 ft: 19058 corp: 7418/309Kb lim: 4096 exec/s: 12273 rss: 606Mb L: 158/3638 MS: 1 EraseBytes-
+	NEW_FUNC[1/1]: 0x557d6d4f3bf0  (/home/runner/work/pcp/pcp/pcp/fuzz/target/x86_64-unknown-linux-gnu/release/f1_messages+0x362bf0) (BuildId: 6265ade9bd253ced67ffb7dd74ed5a2ba84ec329)
+#6685082	NEW    cov: 5431 ft: 19063 corp: 7419/309Kb lim: 4096 exec/s: 12176 rss: 606Mb L: 427/3638 MS: 2 ChangeASCIIInt-CopyPart-
+#6852938	REDUCE cov: 5431 ft: 19063 corp: 7419/309Kb lim: 4096 exec/s: 12215 rss: 606Mb L: 52/3638 MS: 1 EraseBytes-
+#6918709	REDUCE cov: 5431 ft: 19063 corp: 7419/309Kb lim: 4096 exec/s: 12202 rss: 606Mb L: 104/3638 MS: 1 EraseBytes-
+#6963752	REDUCE cov: 5431 ft: 19063 corp: 7419/309Kb lim: 4096 exec/s: 12217 rss: 606Mb L: 1584/3638 MS: 3 ShuffleBytes-ChangeBit-EraseBytes-
+#7003248	REDUCE cov: 5431 ft: 19063 corp: 7419/309Kb lim: 4096 exec/s: 12222 rss: 606Mb L: 375/3638 MS: 1 EraseBytes-
+#7034599	REDUCE cov: 5431 ft: 19063 corp: 7419/309Kb lim: 4096 exec/s: 12212 rss: 606Mb L: 28/3638 MS: 1 EraseBytes-
+#7082153	REDUCE cov: 5431 ft: 19063 corp: 7419/309Kb lim: 4096 exec/s: 12210 rss: 606Mb L: 22/3638 MS: 4 ChangeBinInt-ChangeASCIIInt-ShuffleBytes-EraseBytes-
+#7096074	REDUCE cov: 5431 ft: 19063 corp: 7419/309Kb lim: 4096 exec/s: 12213 rss: 606Mb L: 99/3638 MS: 1 EraseBytes-
+#7192355	REDUCE cov: 5431 ft: 19063 corp: 7419/309Kb lim: 4096 exec/s: 12231 rss: 606Mb L: 77/3638 MS: 1 EraseBytes-
+#7284456	REDUCE cov: 5431 ft: 19063 corp: 7419/309Kb lim: 4096 exec/s: 12242 rss: 609Mb L: 38/3638 MS: 1 EraseBytes-
+#7349236	DONE   cov: 5431 ft: 19063 corp: 7419/309Kb lim: 4096 exec/s: 12228 rss: 609Mb
+###### Recommended dictionary. ######
+"request" # Uses: 551591
+###### End of recommended dictionary. ######
+Done 7349236 runs in 601 second(s)
