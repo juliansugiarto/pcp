@@ -1,0 +1,40 @@
+     Running `fuzz/target/x86_64-unknown-linux-gnu/release/f5_jobs -artifact_prefix=/home/runner/work/pcp/pcp/pcp/fuzz/artifacts/f5_jobs/ -max_total_time=900 -timeout=20 -rss_limit_mb=2048 fuzz/corpus/f5_jobs`
+INFO: Running with entropic power schedule (0xFF, 100).
+INFO: Seed: 698688792
+INFO: Loaded 1 modules   (1590 inline 8-bit counters): 1590 [0x55d07fc80950, 0x55d07fc80f86), 
+INFO: Loaded 1 PC tables (1590 PCs): 1590 [0x55d07fc80f88,0x55d07fc872e8), 
+INFO:     3065 files found in fuzz/corpus/f5_jobs
+INFO: -max_len is not provided; libFuzzer will not generate inputs larger than 4096 bytes
+INFO: seed corpus: files: 3065 min: 1b max: 2396b total: 804771b rss: 47Mb
+#2048	pulse  cov: 479 ft: 1482 corp: 384/16Kb exec/s: 68 rss: 85Mb
+#3066	INITED cov: 479 ft: 1543 corp: 406/26Kb exec/s: 102 rss: 150Mb
+#4096	pulse  cov: 479 ft: 1543 corp: 406/26Kb lim: 1833 exec/s: 128 rss: 152Mb
+#8192	pulse  cov: 479 ft: 1543 corp: 406/26Kb lim: 1873 exec/s: 221 rss: 158Mb
+#16384	pulse  cov: 479 ft: 1543 corp: 406/26Kb lim: 1953 exec/s: 315 rss: 172Mb
+#32554	NEW    cov: 482 ft: 1546 corp: 407/26Kb lim: 2108 exec/s: 374 rss: 199Mb L: 27/1813 MS: 3 ChangeByte-ChangeByte-CopyPart-
+#32768	pulse  cov: 482 ft: 1546 corp: 407/26Kb lim: 2108 exec/s: 376 rss: 199Mb
+#53570	REDUCE cov: 482 ft: 1546 corp: 407/26Kb lim: 2317 exec/s: 405 rss: 231Mb L: 293/1813 MS: 1 EraseBytes-
+#65536	pulse  cov: 482 ft: 1546 corp: 407/26Kb lim: 2427 exec/s: 422 rss: 251Mb
+#123464	REDUCE cov: 482 ft: 1546 corp: 407/26Kb lim: 3010 exec/s: 440 rss: 336Mb L: 29/1813 MS: 4 ChangeBit-ChangeASCIIInt-ChangeBit-EraseBytes-
+#131072	pulse  cov: 482 ft: 1546 corp: 407/26Kb lim: 3076 exec/s: 445 rss: 349Mb
+#161585	REDUCE cov: 482 ft: 1546 corp: 407/26Kb lim: 3384 exec/s: 472 rss: 392Mb L: 290/1813 MS: 1 EraseBytes-
+#162718	REDUCE cov: 482 ft: 1546 corp: 407/26Kb lim: 3395 exec/s: 473 rss: 396Mb L: 40/1813 MS: 3 InsertByte-ChangeASCIIInt-EraseBytes-
+#197920	REDUCE cov: 482 ft: 1546 corp: 407/26Kb lim: 3736 exec/s: 498 rss: 428Mb L: 654/1813 MS: 2 CopyPart-EraseBytes-
+#200736	REDUCE cov: 482 ft: 1546 corp: 407/26Kb lim: 3758 exec/s: 499 rss: 428Mb L: 1470/1813 MS: 1 EraseBytes-
+#230322	REDUCE cov: 482 ft: 1546 corp: 407/26Kb lim: 4044 exec/s: 500 rss: 428Mb L: 99/1813 MS: 1 EraseBytes-
+#240794	REDUCE cov: 482 ft: 1546 corp: 407/26Kb lim: 4096 exec/s: 504 rss: 433Mb L: 171/1813 MS: 2 CMP-EraseBytes- DE: "\376\377\377\346"-
+#253200	REDUCE cov: 482 ft: 1546 corp: 407/26Kb lim: 4096 exec/s: 508 rss: 433Mb L: 701/1813 MS: 1 EraseBytes-
+#262144	pulse  cov: 482 ft: 1546 corp: 407/26Kb lim: 4096 exec/s: 513 rss: 433Mb
+#262996	REDUCE cov: 482 ft: 1546 corp: 407/26Kb lim: 4096 exec/s: 511 rss: 433Mb L: 74/1813 MS: 1 EraseBytes-
+#267669	REDUCE cov: 482 ft: 1546 corp: 407/26Kb lim: 4096 exec/s: 513 rss: 433Mb L: 647/1813 MS: 3 ChangeASCIIInt-ChangeBit-EraseBytes-
+#281991	REDUCE cov: 482 ft: 1546 corp: 407/26Kb lim: 4096 exec/s: 524 rss: 433Mb L: 45/1813 MS: 2 ChangeBit-EraseBytes-
+#320252	REDUCE cov: 482 ft: 1546 corp: 407/26Kb lim: 4096 exec/s: 529 rss: 433Mb L: 85/1813 MS: 1 EraseBytes-
+#352963	REDUCE cov: 482 ft: 1546 corp: 407/26Kb lim: 4096 exec/s: 533 rss: 433Mb L: 163/1813 MS: 1 EraseBytes-
+#407896	REDUCE cov: 482 ft: 1546 corp: 407/26Kb lim: 4096 exec/s: 551 rss: 433Mb L: 39/1813 MS: 3 ChangeASCIIInt-ShuffleBytes-EraseBytes-
+#431767	REDUCE cov: 482 ft: 1546 corp: 407/26Kb lim: 4096 exec/s: 542 rss: 433Mb L: 285/1813 MS: 1 EraseBytes-
+#438064	REDUCE cov: 482 ft: 1546 corp: 407/26Kb lim: 4096 exec/s: 542 rss: 433Mb L: 158/1813 MS: 2 ChangeBit-EraseBytes-
+#492574	DONE   cov: 482 ft: 1546 corp: 407/26Kb lim: 4096 exec/s: 546 rss: 433Mb
+###### Recommended dictionary. ######
+"\376\377\377\346" # Uses: 22335
+###### End of recommended dictionary. ######
+Done 492574 runs in 902 second(s)
