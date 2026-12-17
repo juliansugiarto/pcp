@@ -1,0 +1,40 @@
+INFO: Seed: 4073875591
+INFO: Loaded 1 modules   (1590 inline 8-bit counters): 1590 [0x55ce1cb8b950, 0x55ce1cb8bf86), 
+INFO: Loaded 1 PC tables (1590 PCs): 1590 [0x55ce1cb8bf88,0x55ce1cb922e8), 
+INFO:     3178 files found in fuzz/corpus/f5_jobs
+INFO: -max_len is not provided; libFuzzer will not generate inputs larger than 4096 bytes
+INFO: seed corpus: files: 3178 min: 1b max: 2396b total: 839564b rss: 51Mb
+#2048	pulse  cov: 486 ft: 1487 corp: 388/16079b exec/s: 68 rss: 85Mb
+#3179	INITED cov: 486 ft: 1556 corp: 414/25Kb exec/s: 102 rss: 156Mb
+#4096	pulse  cov: 486 ft: 1556 corp: 414/25Kb lim: 1823 exec/s: 132 rss: 158Mb
+#8192	pulse  cov: 486 ft: 1556 corp: 414/25Kb lim: 1863 exec/s: 227 rss: 163Mb
+#16384	pulse  cov: 486 ft: 1556 corp: 414/25Kb lim: 1953 exec/s: 297 rss: 176Mb
+#32768	pulse  cov: 486 ft: 1556 corp: 414/25Kb lim: 2108 exec/s: 461 rss: 199Mb
+#32941	REDUCE cov: 486 ft: 1556 corp: 414/25Kb lim: 2119 exec/s: 463 rss: 200Mb L: 76/1813 MS: 2 EraseBytes-InsertByte-
+#65536	pulse  cov: 486 ft: 1556 corp: 414/25Kb lim: 2438 exec/s: 528 rss: 250Mb
+#71099	REDUCE cov: 486 ft: 1556 corp: 414/25Kb lim: 2493 exec/s: 555 rss: 258Mb L: 315/1813 MS: 3 ChangeBinInt-EraseBytes-CopyPart-
+#126681	REDUCE cov: 486 ft: 1556 corp: 414/25Kb lim: 3043 exec/s: 546 rss: 344Mb L: 67/1813 MS: 2 ChangeASCIIInt-EraseBytes-
+#131072	pulse  cov: 486 ft: 1556 corp: 414/25Kb lim: 3076 exec/s: 537 rss: 353Mb
+#156508	REDUCE cov: 486 ft: 1556 corp: 414/25Kb lim: 3329 exec/s: 534 rss: 391Mb L: 66/1813 MS: 2 ChangeBit-EraseBytes-
+#168035	REDUCE cov: 486 ft: 1556 corp: 414/25Kb lim: 3439 exec/s: 554 rss: 406Mb L: 234/1813 MS: 1 EraseBytes-
+#179216	REDUCE cov: 486 ft: 1556 corp: 414/25Kb lim: 3549 exec/s: 568 rss: 417Mb L: 39/1813 MS: 1 EraseBytes-
+#186277	REDUCE cov: 486 ft: 1556 corp: 414/25Kb lim: 3615 exec/s: 564 rss: 427Mb L: 47/1813 MS: 1 EraseBytes-
+#195658	REDUCE cov: 486 ft: 1556 corp: 414/25Kb lim: 3703 exec/s: 559 rss: 427Mb L: 272/1813 MS: 1 EraseBytes-
+#201624	REDUCE cov: 486 ft: 1556 corp: 414/25Kb lim: 3758 exec/s: 561 rss: 427Mb L: 529/1813 MS: 1 EraseBytes-
+#213010	REDUCE cov: 486 ft: 1556 corp: 414/25Kb lim: 3868 exec/s: 553 rss: 427Mb L: 74/1813 MS: 1 EraseBytes-
+#226701	REDUCE cov: 486 ft: 1556 corp: 414/25Kb lim: 4000 exec/s: 538 rss: 433Mb L: 29/1813 MS: 1 EraseBytes-
+#231508	REDUCE cov: 486 ft: 1556 corp: 414/25Kb lim: 4044 exec/s: 540 rss: 436Mb L: 53/1813 MS: 2 ChangeASCIIInt-EraseBytes-
+#262144	pulse  cov: 486 ft: 1556 corp: 414/25Kb lim: 4096 exec/s: 555 rss: 436Mb
+#272961	REDUCE cov: 486 ft: 1556 corp: 414/25Kb lim: 4096 exec/s: 552 rss: 436Mb L: 505/1813 MS: 3 ChangeASCIIInt-EraseBytes-CopyPart-
+#289044	REDUCE cov: 486 ft: 1556 corp: 414/25Kb lim: 4096 exec/s: 563 rss: 436Mb L: 26/1813 MS: 3 ChangeBit-ShuffleBytes-EraseBytes-
+#290416	REDUCE cov: 486 ft: 1556 corp: 414/25Kb lim: 4096 exec/s: 563 rss: 436Mb L: 504/1813 MS: 2 CopyPart-EraseBytes-
+#299217	REDUCE cov: 486 ft: 1556 corp: 414/25Kb lim: 4096 exec/s: 560 rss: 436Mb L: 68/1813 MS: 1 EraseBytes-
+#413285	REDUCE cov: 486 ft: 1556 corp: 414/25Kb lim: 4096 exec/s: 582 rss: 436Mb L: 233/1813 MS: 3 CopyPart-ChangeByte-EraseBytes-
+#447831	REDUCE cov: 486 ft: 1556 corp: 414/25Kb lim: 4096 exec/s: 590 rss: 436Mb L: 465/1813 MS: 1 EraseBytes-
+#456432	REDUCE cov: 486 ft: 1556 corp: 414/25Kb lim: 4096 exec/s: 595 rss: 436Mb L: 271/1813 MS: 1 EraseBytes-
+#458728	REDUCE cov: 486 ft: 1556 corp: 414/25Kb lim: 4096 exec/s: 598 rss: 436Mb L: 58/1813 MS: 1 EraseBytes-
+#462154	REDUCE cov: 486 ft: 1556 corp: 414/25Kb lim: 4096 exec/s: 600 rss: 436Mb L: 45/1813 MS: 1 EraseBytes-
+#516778	REDUCE cov: 486 ft: 1556 corp: 414/25Kb lim: 4096 exec/s: 596 rss: 436Mb L: 503/1813 MS: 4 ShuffleBytes-ChangeBit-ChangeASCIIInt-EraseBytes-
+#524288	pulse  cov: 486 ft: 1556 corp: 414/25Kb lim: 4096 exec/s: 596 rss: 436Mb
+#542213	DONE   cov: 486 ft: 1556 corp: 414/25Kb lim: 4096 exec/s: 600 rss: 436Mb
+Done 542213 runs in 903 second(s)
