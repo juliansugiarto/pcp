@@ -1,0 +1,40 @@
+#73053	REDUCE cov: 486 ft: 1556 corp: 409/25Kb lim: 2504 exec/s: 465 rss: 268Mb L: 145/1813 MS: 1 EraseBytes-
+#76495	REDUCE cov: 486 ft: 1556 corp: 409/25Kb lim: 2537 exec/s: 472 rss: 274Mb L: 220/1813 MS: 2 ShuffleBytes-EraseBytes-
+#91281	REDUCE cov: 486 ft: 1556 corp: 409/25Kb lim: 2680 exec/s: 527 rss: 299Mb L: 488/1813 MS: 1 EraseBytes-
+#110963	REDUCE cov: 486 ft: 1556 corp: 409/25Kb lim: 2867 exec/s: 543 rss: 329Mb L: 1292/1813 MS: 2 EraseBytes-CopyPart-
+#126106	REDUCE cov: 486 ft: 1556 corp: 409/25Kb lim: 3010 exec/s: 573 rss: 355Mb L: 44/1813 MS: 3 ChangeBinInt-ChangeBit-EraseBytes-
+#131072	pulse  cov: 486 ft: 1556 corp: 409/25Kb lim: 3054 exec/s: 577 rss: 364Mb
+#143182	REDUCE cov: 486 ft: 1556 corp: 409/25Kb lim: 3175 exec/s: 584 rss: 385Mb L: 463/1813 MS: 1 EraseBytes-
+#160161	NEW    cov: 486 ft: 1557 corp: 410/27Kb lim: 3340 exec/s: 604 rss: 406Mb L: 1613/1813 MS: 4 CopyPart-ChangeASCIIInt-CopyPart-CopyPart-
+#162294	REDUCE cov: 486 ft: 1557 corp: 410/27Kb lim: 3351 exec/s: 605 rss: 408Mb L: 1504/1813 MS: 3 ChangeBinInt-ShuffleBytes-EraseBytes-
+#172268	REDUCE cov: 486 ft: 1557 corp: 410/26Kb lim: 3450 exec/s: 617 rss: 420Mb L: 1470/1813 MS: 4 ChangeASCIIInt-InsertByte-InsertByte-EraseBytes-
+#191311	REDUCE cov: 486 ft: 1557 corp: 410/26Kb lim: 3637 exec/s: 650 rss: 428Mb L: 1357/1813 MS: 3 ChangeBinInt-ChangeASCIIInt-EraseBytes-
+#210747	REDUCE cov: 486 ft: 1557 corp: 410/26Kb lim: 3824 exec/s: 642 rss: 428Mb L: 268/1813 MS: 1 EraseBytes-
+#244118	REDUCE cov: 486 ft: 1557 corp: 410/26Kb lim: 4096 exec/s: 647 rss: 433Mb L: 73/1813 MS: 1 EraseBytes-
+#262144	pulse  cov: 486 ft: 1557 corp: 410/26Kb lim: 4096 exec/s: 636 rss: 433Mb
+#269701	REDUCE cov: 486 ft: 1557 corp: 410/26Kb lim: 4096 exec/s: 636 rss: 433Mb L: 1291/1813 MS: 3 ChangeBit-ChangeBinInt-EraseBytes-
+#318764	REDUCE cov: 486 ft: 1557 corp: 410/26Kb lim: 4096 exec/s: 686 rss: 433Mb L: 258/1813 MS: 3 InsertByte-CopyPart-EraseBytes-
+#335080	REDUCE cov: 486 ft: 1557 corp: 410/26Kb lim: 4096 exec/s: 683 rss: 433Mb L: 1332/1813 MS: 1 EraseBytes-
+#372691	REDUCE cov: 486 ft: 1557 corp: 410/26Kb lim: 4096 exec/s: 666 rss: 433Mb L: 257/1813 MS: 1 EraseBytes-
+#386757	REDUCE cov: 486 ft: 1557 corp: 410/26Kb lim: 4096 exec/s: 652 rss: 433Mb L: 351/1813 MS: 1 EraseBytes-
+#389678	REDUCE cov: 486 ft: 1557 corp: 410/26Kb lim: 4096 exec/s: 651 rss: 433Mb L: 56/1813 MS: 1 EraseBytes-
+#414894	REDUCE cov: 486 ft: 1557 corp: 410/26Kb lim: 4096 exec/s: 648 rss: 433Mb L: 499/1813 MS: 1 EraseBytes-
+#420510	REDUCE cov: 486 ft: 1557 corp: 410/26Kb lim: 4096 exec/s: 649 rss: 433Mb L: 143/1813 MS: 1 EraseBytes-
+#436426	REDUCE cov: 486 ft: 1557 corp: 410/26Kb lim: 4096 exec/s: 644 rss: 433Mb L: 141/1813 MS: 1 EraseBytes-
+#439895	REDUCE cov: 486 ft: 1557 corp: 410/26Kb lim: 4096 exec/s: 645 rss: 433Mb L: 251/1813 MS: 3 CopyPart-ChangeByte-EraseBytes-
+#454216	REDUCE cov: 486 ft: 1557 corp: 410/26Kb lim: 4096 exec/s: 636 rss: 433Mb L: 1280/1813 MS: 1 EraseBytes-
+#501733	REDUCE cov: 486 ft: 1557 corp: 410/26Kb lim: 4096 exec/s: 640 rss: 433Mb L: 1297/1813 MS: 2 CMP-EraseBytes- DE: "=="-
+#524288	pulse  cov: 486 ft: 1557 corp: 410/26Kb lim: 4096 exec/s: 640 rss: 433Mb
+#530874	REDUCE cov: 486 ft: 1557 corp: 410/26Kb lim: 4096 exec/s: 637 rss: 433Mb L: 43/1813 MS: 1 EraseBytes-
+#545505	REDUCE cov: 486 ft: 1557 corp: 410/26Kb lim: 4096 exec/s: 647 rss: 433Mb L: 244/1813 MS: 1 EraseBytes-
+#550676	REDUCE cov: 486 ft: 1557 corp: 410/26Kb lim: 4096 exec/s: 648 rss: 433Mb L: 139/1813 MS: 1 EraseBytes-
+#550997	REDUCE cov: 486 ft: 1557 corp: 410/26Kb lim: 4096 exec/s: 648 rss: 433Mb L: 54/1813 MS: 1 EraseBytes-
+#552823	REDUCE cov: 486 ft: 1557 corp: 410/26Kb lim: 4096 exec/s: 645 rss: 433Mb L: 484/1813 MS: 1 EraseBytes-
+#569135	REDUCE cov: 486 ft: 1557 corp: 410/26Kb lim: 4096 exec/s: 651 rss: 433Mb L: 479/1813 MS: 2 CMP-EraseBytes- DE: "\017\000\000\000\000\000\000\000"-
+#586134	REDUCE cov: 486 ft: 1557 corp: 410/26Kb lim: 4096 exec/s: 651 rss: 433Mb L: 57/1813 MS: 3 PersAutoDict-ShuffleBytes-EraseBytes- DE: "=="-
+#586599	DONE   cov: 486 ft: 1557 corp: 410/26Kb lim: 4096 exec/s: 650 rss: 433Mb
+###### Recommended dictionary. ######
+"==" # Uses: 6719
+"\017\000\000\000\000\000\000\000" # Uses: 742
+###### End of recommended dictionary. ######
+Done 586599 runs in 902 second(s)
