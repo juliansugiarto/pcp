@@ -1,0 +1,40 @@
+#162911	REDUCE cov: 3818 ft: 15153 corp: 1907/177Kb lim: 4096 exec/s: 400 rss: 549Mb L: 12/3397 MS: 2 ChangeByte-EraseBytes-
+#163319	REDUCE cov: 3818 ft: 15153 corp: 1907/177Kb lim: 4096 exec/s: 399 rss: 549Mb L: 48/3397 MS: 3 InsertRepeatedBytes-ShuffleBytes-EraseBytes-
+#175865	REDUCE cov: 3818 ft: 15153 corp: 1907/177Kb lim: 4096 exec/s: 399 rss: 549Mb L: 79/3397 MS: 1 EraseBytes-
+#176347	REDUCE cov: 3818 ft: 15153 corp: 1907/177Kb lim: 4096 exec/s: 399 rss: 549Mb L: 17/3397 MS: 2 ShuffleBytes-EraseBytes-
+#177433	REDUCE cov: 3818 ft: 15153 corp: 1907/177Kb lim: 4096 exec/s: 400 rss: 550Mb L: 28/3397 MS: 1 EraseBytes-
+#177454	REDUCE cov: 3818 ft: 15153 corp: 1907/177Kb lim: 4096 exec/s: 400 rss: 550Mb L: 53/3397 MS: 1 EraseBytes-
+#179715	REDUCE cov: 3818 ft: 15153 corp: 1907/177Kb lim: 4096 exec/s: 400 rss: 550Mb L: 16/3397 MS: 1 EraseBytes-
+#181060	NEW    cov: 3818 ft: 15154 corp: 1908/178Kb lim: 4096 exec/s: 399 rss: 550Mb L: 306/3397 MS: 5 ShuffleBytes-InsertRepeatedBytes-CrossOver-ChangeASCIIInt-InsertByte-
+#183341	REDUCE cov: 3818 ft: 15154 corp: 1908/178Kb lim: 4096 exec/s: 400 rss: 550Mb L: 65/3397 MS: 1 EraseBytes-
+#188522	REDUCE cov: 3818 ft: 15154 corp: 1908/178Kb lim: 4096 exec/s: 400 rss: 550Mb L: 129/3397 MS: 1 EraseBytes-
+#195194	REDUCE cov: 3818 ft: 15154 corp: 1908/178Kb lim: 4096 exec/s: 400 rss: 550Mb L: 284/3397 MS: 2 ChangeBinInt-EraseBytes-
+#197550	REDUCE cov: 3818 ft: 15154 corp: 1908/178Kb lim: 4096 exec/s: 400 rss: 550Mb L: 104/3397 MS: 1 EraseBytes-
+#202246	REDUCE cov: 3818 ft: 15154 corp: 1908/178Kb lim: 4096 exec/s: 400 rss: 550Mb L: 63/3397 MS: 1 EraseBytes-
+#209404	REDUCE cov: 3818 ft: 15154 corp: 1908/178Kb lim: 4096 exec/s: 400 rss: 550Mb L: 223/3397 MS: 3 ChangeBinInt-PersAutoDict-EraseBytes- DE: "cap_msat"-
+#213125	REDUCE cov: 3818 ft: 15154 corp: 1908/178Kb lim: 4096 exec/s: 400 rss: 550Mb L: 169/3397 MS: 1 EraseBytes-
+#216196	REDUCE cov: 3818 ft: 15154 corp: 1908/178Kb lim: 4096 exec/s: 400 rss: 550Mb L: 39/3397 MS: 1 EraseBytes-
+#220538	REDUCE cov: 3818 ft: 15154 corp: 1908/178Kb lim: 4096 exec/s: 400 rss: 550Mb L: 1024/3397 MS: 2 ChangeASCIIInt-EraseBytes-
+#221284	REDUCE cov: 3818 ft: 15154 corp: 1908/178Kb lim: 4096 exec/s: 400 rss: 550Mb L: 1000/3397 MS: 1 EraseBytes-
+#221525	REDUCE cov: 3818 ft: 15154 corp: 1908/178Kb lim: 4096 exec/s: 400 rss: 550Mb L: 27/3397 MS: 1 EraseBytes-
+#221953	REDUCE cov: 3818 ft: 15154 corp: 1908/178Kb lim: 4096 exec/s: 400 rss: 550Mb L: 50/3397 MS: 3 ChangeBinInt-InsertByte-EraseBytes-
+#223339	REDUCE cov: 3818 ft: 15154 corp: 1908/178Kb lim: 4096 exec/s: 400 rss: 552Mb L: 165/3397 MS: 1 EraseBytes-
+#224169	REDUCE cov: 3818 ft: 15154 corp: 1908/178Kb lim: 4096 exec/s: 401 rss: 556Mb L: 43/3397 MS: 5 ChangeASCIIInt-CopyPart-ShuffleBytes-PersAutoDict-EraseBytes- DE: "cap_msat"-
+#226755	REDUCE cov: 3818 ft: 15154 corp: 1908/178Kb lim: 4096 exec/s: 400 rss: 556Mb L: 10/3397 MS: 1 EraseBytes-
+#228716	REDUCE cov: 3818 ft: 15154 corp: 1908/178Kb lim: 4096 exec/s: 401 rss: 556Mb L: 245/3397 MS: 1 EraseBytes-
+#230407	NEW    cov: 3818 ft: 15156 corp: 1909/178Kb lim: 4096 exec/s: 400 rss: 556Mb L: 374/3397 MS: 1 CopyPart-
+#232115	REDUCE cov: 3818 ft: 15156 corp: 1909/178Kb lim: 4096 exec/s: 400 rss: 556Mb L: 66/3397 MS: 3 InsertByte-CrossOver-EraseBytes-
+#233256	REDUCE cov: 3818 ft: 15156 corp: 1909/178Kb lim: 4096 exec/s: 400 rss: 556Mb L: 47/3397 MS: 1 EraseBytes-
+#233687	REDUCE cov: 3818 ft: 15156 corp: 1909/178Kb lim: 4096 exec/s: 400 rss: 556Mb L: 65/3397 MS: 1 EraseBytes-
+#235233	REDUCE cov: 3818 ft: 15156 corp: 1909/178Kb lim: 4096 exec/s: 400 rss: 556Mb L: 27/3397 MS: 1 EraseBytes-
+#235289	REDUCE cov: 3818 ft: 15156 corp: 1909/178Kb lim: 4096 exec/s: 400 rss: 556Mb L: 658/3397 MS: 1 EraseBytes-
+#236692	REDUCE cov: 3818 ft: 15156 corp: 1909/178Kb lim: 4096 exec/s: 401 rss: 556Mb L: 78/3397 MS: 3 CMP-CopyPart-EraseBytes- DE: "scope"-
+#237048	REDUCE cov: 3818 ft: 15156 corp: 1909/178Kb lim: 4096 exec/s: 401 rss: 556Mb L: 69/3397 MS: 1 EraseBytes-
+#237448	REDUCE cov: 3818 ft: 15156 corp: 1909/178Kb lim: 4096 exec/s: 401 rss: 556Mb L: 48/3397 MS: 5 PersAutoDict-ChangeBit-ChangeBinInt-EraseBytes-ChangeBinInt- DE: "cap_msat"-
+#239144	REDUCE cov: 3818 ft: 15156 corp: 1909/178Kb lim: 4096 exec/s: 401 rss: 556Mb L: 50/3397 MS: 1 EraseBytes-
+#241049	DONE   cov: 3818 ft: 15156 corp: 1909/178Kb lim: 4096 exec/s: 401 rss: 556Mb
+###### Recommended dictionary. ######
+"cap_msat" # Uses: 10290
+"scope" # Uses: 184
+###### End of recommended dictionary. ######
+Done 241049 runs in 601 second(s)
