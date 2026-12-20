@@ -1,0 +1,40 @@
+#80775	REDUCE cov: 3826 ft: 15174 corp: 1915/179Kb lim: 4096 exec/s: 300 rss: 523Mb L: 42/4008 MS: 2 ShuffleBytes-EraseBytes-
+#83257	REDUCE cov: 3826 ft: 15174 corp: 1915/179Kb lim: 4096 exec/s: 300 rss: 523Mb L: 54/4008 MS: 2 ShuffleBytes-EraseBytes-
+#85383	REDUCE cov: 3826 ft: 15174 corp: 1915/179Kb lim: 4096 exec/s: 300 rss: 523Mb L: 44/4008 MS: 1 EraseBytes-
+#85695	REDUCE cov: 3826 ft: 15174 corp: 1915/179Kb lim: 4096 exec/s: 299 rss: 523Mb L: 48/4008 MS: 2 ChangeBinInt-EraseBytes-
+#89202	REDUCE cov: 3826 ft: 15174 corp: 1915/179Kb lim: 4096 exec/s: 300 rss: 523Mb L: 52/4008 MS: 2 ChangeBit-EraseBytes-
+#92813	REDUCE cov: 3826 ft: 15174 corp: 1915/179Kb lim: 4096 exec/s: 300 rss: 523Mb L: 56/4008 MS: 1 EraseBytes-
+#96006	NEW    cov: 3828 ft: 15176 corp: 1916/179Kb lim: 4096 exec/s: 299 rss: 524Mb L: 11/4008 MS: 3 ShuffleBytes-ChangeBinInt-EraseBytes-
+#97585	REDUCE cov: 3828 ft: 15176 corp: 1916/179Kb lim: 4096 exec/s: 298 rss: 524Mb L: 358/4008 MS: 4 ChangeByte-ShuffleBytes-ChangeBit-EraseBytes-
+#103121	REDUCE cov: 3828 ft: 15176 corp: 1916/179Kb lim: 4096 exec/s: 298 rss: 524Mb L: 18/4008 MS: 1 EraseBytes-
+#103567	REDUCE cov: 3828 ft: 15176 corp: 1916/179Kb lim: 4096 exec/s: 299 rss: 525Mb L: 38/4008 MS: 1 EraseBytes-
+#103733	REDUCE cov: 3828 ft: 15176 corp: 1916/179Kb lim: 4096 exec/s: 298 rss: 526Mb L: 105/4008 MS: 1 EraseBytes-
+#104304	REDUCE cov: 3828 ft: 15176 corp: 1916/179Kb lim: 4096 exec/s: 298 rss: 527Mb L: 13/4008 MS: 1 EraseBytes-
+#104710	REDUCE cov: 3828 ft: 15176 corp: 1916/179Kb lim: 4096 exec/s: 299 rss: 530Mb L: 354/4008 MS: 1 EraseBytes-
+#105631	REDUCE cov: 3828 ft: 15176 corp: 1916/179Kb lim: 4096 exec/s: 299 rss: 534Mb L: 23/4008 MS: 1 EraseBytes-
+#106122	REDUCE cov: 3828 ft: 15176 corp: 1916/179Kb lim: 4096 exec/s: 298 rss: 534Mb L: 10/4008 MS: 1 EraseBytes-
+#106842	REDUCE cov: 3828 ft: 15176 corp: 1916/179Kb lim: 4096 exec/s: 298 rss: 534Mb L: 375/4008 MS: 5 CrossOver-CopyPart-ShuffleBytes-ShuffleBytes-EraseBytes-
+#107458	REDUCE cov: 3828 ft: 15176 corp: 1916/179Kb lim: 4096 exec/s: 298 rss: 534Mb L: 64/4008 MS: 1 EraseBytes-
+#112179	REDUCE cov: 3828 ft: 15176 corp: 1916/179Kb lim: 4096 exec/s: 299 rss: 534Mb L: 71/4008 MS: 1 EraseBytes-
+#112995	REDUCE cov: 3828 ft: 15176 corp: 1916/179Kb lim: 4096 exec/s: 298 rss: 534Mb L: 721/4008 MS: 1 EraseBytes-
+#120008	REDUCE cov: 3828 ft: 15176 corp: 1916/179Kb lim: 4096 exec/s: 299 rss: 534Mb L: 2050/4008 MS: 3 CrossOver-InsertRepeatedBytes-EraseBytes-
+#122519	REDUCE cov: 3828 ft: 15176 corp: 1916/179Kb lim: 4096 exec/s: 298 rss: 534Mb L: 39/4008 MS: 1 EraseBytes-
+#127535	REDUCE cov: 3828 ft: 15176 corp: 1916/179Kb lim: 4096 exec/s: 299 rss: 534Mb L: 63/4008 MS: 1 EraseBytes-
+#129442	REDUCE cov: 3828 ft: 15176 corp: 1916/179Kb lim: 4096 exec/s: 299 rss: 534Mb L: 22/4008 MS: 2 ShuffleBytes-EraseBytes-
+#130753	REDUCE cov: 3828 ft: 15176 corp: 1916/179Kb lim: 4096 exec/s: 299 rss: 534Mb L: 10/4008 MS: 1 EraseBytes-
+#131072	pulse  cov: 3828 ft: 15176 corp: 1916/179Kb lim: 4096 exec/s: 299 rss: 535Mb
+#139957	NEW    cov: 3828 ft: 15180 corp: 1917/179Kb lim: 4096 exec/s: 299 rss: 535Mb L: 272/4008 MS: 4 CrossOver-ChangeASCIIInt-ChangeASCIIInt-CopyPart-
+#140179	REDUCE cov: 3828 ft: 15180 corp: 1917/179Kb lim: 4096 exec/s: 298 rss: 535Mb L: 154/4008 MS: 2 EraseBytes-CopyPart-
+#140562	REDUCE cov: 3828 ft: 15180 corp: 1917/179Kb lim: 4096 exec/s: 299 rss: 535Mb L: 60/4008 MS: 3 InsertByte-ShuffleBytes-EraseBytes-
+#140603	REDUCE cov: 3828 ft: 15180 corp: 1917/179Kb lim: 4096 exec/s: 299 rss: 535Mb L: 65/4008 MS: 1 EraseBytes-
+#141234	REDUCE cov: 3828 ft: 15180 corp: 1917/179Kb lim: 4096 exec/s: 299 rss: 535Mb L: 203/4008 MS: 1 EraseBytes-
+#141595	REDUCE cov: 3828 ft: 15180 corp: 1917/179Kb lim: 4096 exec/s: 299 rss: 535Mb L: 127/4008 MS: 1 EraseBytes-
+#145806	REDUCE cov: 3828 ft: 15180 corp: 1917/179Kb lim: 4096 exec/s: 299 rss: 536Mb L: 153/4008 MS: 1 EraseBytes-
+#154867	REDUCE cov: 3828 ft: 15180 corp: 1917/179Kb lim: 4096 exec/s: 299 rss: 536Mb L: 189/4008 MS: 1 EraseBytes-
+#157378	REDUCE cov: 3828 ft: 15180 corp: 1917/179Kb lim: 4096 exec/s: 299 rss: 536Mb L: 353/4008 MS: 1 EraseBytes-
+#160009	REDUCE cov: 3828 ft: 15180 corp: 1917/179Kb lim: 4096 exec/s: 299 rss: 536Mb L: 43/4008 MS: 1 EraseBytes-
+#163660	REDUCE cov: 3828 ft: 15180 corp: 1917/179Kb lim: 4096 exec/s: 299 rss: 536Mb L: 67/4008 MS: 1 EraseBytes-
+#172176	REDUCE cov: 3828 ft: 15180 corp: 1917/179Kb lim: 4096 exec/s: 299 rss: 536Mb L: 583/4008 MS: 1 EraseBytes-
+#172477	REDUCE cov: 3828 ft: 15180 corp: 1917/179Kb lim: 4096 exec/s: 299 rss: 536Mb L: 64/4008 MS: 1 EraseBytes-
+#179882	DONE   cov: 3828 ft: 15180 corp: 1917/179Kb lim: 4096 exec/s: 299 rss: 536Mb
+Done 179882 runs in 601 second(s)
