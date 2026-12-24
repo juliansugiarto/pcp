@@ -1,0 +1,40 @@
+#1397214	REDUCE cov: 5806 ft: 14652 corp: 2435/366Kb lim: 4096 exec/s: 1956 rss: 621Mb L: 102/4021 MS: 2 ChangeASCIIInt-EraseBytes-
+#1398355	REDUCE cov: 5806 ft: 14652 corp: 2435/366Kb lim: 4096 exec/s: 1958 rss: 621Mb L: 1883/4021 MS: 1 EraseBytes-
+#1421192	REDUCE cov: 5806 ft: 14652 corp: 2435/365Kb lim: 4096 exec/s: 1957 rss: 621Mb L: 1213/4021 MS: 2 EraseBytes-CopyPart-
+#1422759	REDUCE cov: 5806 ft: 14652 corp: 2435/365Kb lim: 4096 exec/s: 1957 rss: 621Mb L: 43/4021 MS: 2 ShuffleBytes-EraseBytes-
+#1428350	REDUCE cov: 5806 ft: 14652 corp: 2435/365Kb lim: 4096 exec/s: 1956 rss: 621Mb L: 61/4021 MS: 1 EraseBytes-
+#1446376	REDUCE cov: 5806 ft: 14652 corp: 2435/365Kb lim: 4096 exec/s: 1954 rss: 621Mb L: 182/4021 MS: 1 EraseBytes-
+#1457972	REDUCE cov: 5806 ft: 14652 corp: 2435/365Kb lim: 4096 exec/s: 1951 rss: 621Mb L: 161/4021 MS: 1 EraseBytes-
+#1466633	REDUCE cov: 5806 ft: 14652 corp: 2435/365Kb lim: 4096 exec/s: 1952 rss: 621Mb L: 62/4021 MS: 1 EraseBytes-
+#1478664	REDUCE cov: 5806 ft: 14652 corp: 2435/365Kb lim: 4096 exec/s: 1950 rss: 621Mb L: 744/4021 MS: 1 EraseBytes-
+#1488225	REDUCE cov: 5806 ft: 14652 corp: 2435/365Kb lim: 4096 exec/s: 1950 rss: 621Mb L: 169/4021 MS: 1 EraseBytes-
+#1506788	REDUCE cov: 5806 ft: 14652 corp: 2435/365Kb lim: 4096 exec/s: 1946 rss: 621Mb L: 708/4021 MS: 3 CopyPart-ChangeByte-EraseBytes-
+#1520139	REDUCE cov: 5806 ft: 14652 corp: 2435/365Kb lim: 4096 exec/s: 1946 rss: 621Mb L: 47/4021 MS: 1 EraseBytes-
+#1521240	REDUCE cov: 5806 ft: 14652 corp: 2435/365Kb lim: 4096 exec/s: 1945 rss: 621Mb L: 716/4021 MS: 1 EraseBytes-
+#1527931	REDUCE cov: 5806 ft: 14652 corp: 2435/365Kb lim: 4096 exec/s: 1946 rss: 621Mb L: 160/4021 MS: 1 EraseBytes-
+#1534923	REDUCE cov: 5806 ft: 14652 corp: 2435/365Kb lim: 4096 exec/s: 1942 rss: 621Mb L: 64/4021 MS: 2 ChangeASCIIInt-EraseBytes-
+#1542254	REDUCE cov: 5806 ft: 14652 corp: 2435/365Kb lim: 4096 exec/s: 1942 rss: 621Mb L: 256/4021 MS: 1 EraseBytes-
+#1546601	REDUCE cov: 5806 ft: 14652 corp: 2435/365Kb lim: 4096 exec/s: 1942 rss: 621Mb L: 52/4021 MS: 2 ChangeASCIIInt-EraseBytes-
+#1548663	REDUCE cov: 5806 ft: 14652 corp: 2435/365Kb lim: 4096 exec/s: 1940 rss: 621Mb L: 794/4021 MS: 2 ChangeByte-EraseBytes-
+#1555471	REDUCE cov: 5806 ft: 14652 corp: 2435/365Kb lim: 4096 exec/s: 1939 rss: 621Mb L: 165/4021 MS: 3 ShuffleBytes-ShuffleBytes-EraseBytes-
+#1557052	REDUCE cov: 5806 ft: 14652 corp: 2435/365Kb lim: 4096 exec/s: 1939 rss: 621Mb L: 680/4021 MS: 1 EraseBytes-
+#1579423	REDUCE cov: 5806 ft: 14652 corp: 2435/365Kb lim: 4096 exec/s: 1935 rss: 621Mb L: 838/4021 MS: 1 EraseBytes-
+#1585765	REDUCE cov: 5806 ft: 14652 corp: 2435/365Kb lim: 4096 exec/s: 1936 rss: 621Mb L: 822/4021 MS: 2 ChangeBit-EraseBytes-
+#1592406	REDUCE cov: 5806 ft: 14652 corp: 2435/365Kb lim: 4096 exec/s: 1934 rss: 621Mb L: 42/4021 MS: 1 EraseBytes-
+#1609111	NEW    cov: 5806 ft: 14654 corp: 2436/367Kb lim: 4096 exec/s: 1931 rss: 621Mb L: 2184/4021 MS: 5 CopyPart-ChangeBinInt-CopyPart-ChangeBit-ChangeASCIIInt-
+#1609518	REDUCE cov: 5806 ft: 14654 corp: 2436/367Kb lim: 4096 exec/s: 1932 rss: 621Mb L: 544/4021 MS: 2 EraseBytes-CopyPart-
+#1615309	REDUCE cov: 5806 ft: 14654 corp: 2436/367Kb lim: 4096 exec/s: 1929 rss: 621Mb L: 784/4021 MS: 1 EraseBytes-
+#1622331	REDUCE cov: 5806 ft: 14654 corp: 2436/367Kb lim: 4096 exec/s: 1929 rss: 622Mb L: 415/4021 MS: 2 InsertByte-EraseBytes-
+#1650852	REDUCE cov: 5806 ft: 14654 corp: 2436/367Kb lim: 4096 exec/s: 1928 rss: 622Mb L: 1754/4021 MS: 1 EraseBytes-
+#1668858	REDUCE cov: 5806 ft: 14654 corp: 2436/367Kb lim: 4096 exec/s: 1927 rss: 622Mb L: 263/4021 MS: 1 EraseBytes-
+#1671570	REDUCE cov: 5806 ft: 14654 corp: 2436/367Kb lim: 4096 exec/s: 1925 rss: 622Mb L: 285/4021 MS: 2 ChangeASCIIInt-EraseBytes-
+#1677177	REDUCE cov: 5806 ft: 14654 corp: 2436/367Kb lim: 4096 exec/s: 1925 rss: 622Mb L: 401/4021 MS: 2 ChangeBinInt-EraseBytes-
+#1697203	REDUCE cov: 5806 ft: 14654 corp: 2436/367Kb lim: 4096 exec/s: 1924 rss: 622Mb L: 138/4021 MS: 1 EraseBytes-
+#1699439	REDUCE cov: 5806 ft: 14654 corp: 2436/367Kb lim: 4096 exec/s: 1924 rss: 622Mb L: 1334/4021 MS: 1 EraseBytes-
+#1717900	REDUCE cov: 5806 ft: 14654 corp: 2436/367Kb lim: 4096 exec/s: 1923 rss: 623Mb L: 55/4021 MS: 1 EraseBytes-
+#1718141	REDUCE cov: 5806 ft: 14654 corp: 2436/367Kb lim: 4096 exec/s: 1924 rss: 623Mb L: 75/4021 MS: 1 EraseBytes-
+#1731306	DONE   cov: 5806 ft: 14654 corp: 2436/367Kb lim: 4096 exec/s: 1921 rss: 623Mb
+###### Recommended dictionary. ######
+"role" # Uses: 36731
+###### End of recommended dictionary. ######
+Done 1731306 runs in 901 second(s)
