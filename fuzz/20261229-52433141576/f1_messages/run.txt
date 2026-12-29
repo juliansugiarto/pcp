@@ -1,0 +1,40 @@
+#7250269	REDUCE cov: 5780 ft: 19648 corp: 7607/332Kb lim: 4096 exec/s: 15625 rss: 666Mb L: 922/3400 MS: 2 ChangeASCIIInt-EraseBytes-
+#7354460	REDUCE cov: 5780 ft: 19648 corp: 7607/332Kb lim: 4096 exec/s: 15647 rss: 666Mb L: 130/3400 MS: 1 EraseBytes-
+#7368151	REDUCE cov: 5782 ft: 19650 corp: 7608/332Kb lim: 4096 exec/s: 15577 rss: 666Mb L: 446/3400 MS: 1 ShuffleBytes-
+#7378167	REDUCE cov: 5782 ft: 19650 corp: 7608/332Kb lim: 4096 exec/s: 15565 rss: 666Mb L: 147/3400 MS: 1 EraseBytes-
+#7543113	REDUCE cov: 5782 ft: 19650 corp: 7608/332Kb lim: 4096 exec/s: 15584 rss: 666Mb L: 377/3400 MS: 1 EraseBytes-
+#7577249	REDUCE cov: 5782 ft: 19650 corp: 7608/332Kb lim: 4096 exec/s: 15591 rss: 666Mb L: 244/3400 MS: 1 EraseBytes-
+#7580090	REDUCE cov: 5782 ft: 19650 corp: 7608/332Kb lim: 4096 exec/s: 15596 rss: 666Mb L: 131/3400 MS: 1 EraseBytes-
+#7677812	REDUCE cov: 5782 ft: 19650 corp: 7608/332Kb lim: 4096 exec/s: 15605 rss: 666Mb L: 1064/3400 MS: 2 ChangeByte-EraseBytes-
+#7713786	REDUCE cov: 5782 ft: 19650 corp: 7608/332Kb lim: 4096 exec/s: 15583 rss: 666Mb L: 11/3400 MS: 4 ChangeByte-EraseBytes-InsertByte-CMP- DE: "rail"-
+#7733618	REDUCE cov: 5782 ft: 19650 corp: 7608/332Kb lim: 4096 exec/s: 15591 rss: 666Mb L: 326/3400 MS: 2 ChangeBinInt-EraseBytes-
+#7772774	REDUCE cov: 5782 ft: 19650 corp: 7608/332Kb lim: 4096 exec/s: 15576 rss: 666Mb L: 42/3400 MS: 1 EraseBytes-
+#7858892	REDUCE cov: 5782 ft: 19650 corp: 7608/332Kb lim: 4096 exec/s: 15593 rss: 666Mb L: 80/3400 MS: 3 ShuffleBytes-PersAutoDict-EraseBytes- DE: "price_msat"-
+#7937813	REDUCE cov: 5782 ft: 19650 corp: 7608/332Kb lim: 4096 exec/s: 15594 rss: 666Mb L: 276/3400 MS: 1 EraseBytes-
+#7984204	REDUCE cov: 5782 ft: 19650 corp: 7608/332Kb lim: 4096 exec/s: 15594 rss: 666Mb L: 1652/3400 MS: 1 EraseBytes-
+#8016937	REDUCE cov: 5782 ft: 19650 corp: 7608/332Kb lim: 4096 exec/s: 15597 rss: 666Mb L: 277/3400 MS: 3 ChangeBit-ChangeASCIIInt-EraseBytes-
+#8027503	REDUCE cov: 5782 ft: 19650 corp: 7608/332Kb lim: 4096 exec/s: 15587 rss: 666Mb L: 1145/3400 MS: 1 EraseBytes-
+#8030074	REDUCE cov: 5782 ft: 19650 corp: 7608/332Kb lim: 4096 exec/s: 15592 rss: 666Mb L: 440/3400 MS: 1 EraseBytes-
+#8093406	REDUCE cov: 5782 ft: 19650 corp: 7608/332Kb lim: 4096 exec/s: 15594 rss: 666Mb L: 12/3400 MS: 2 EraseBytes-PersAutoDict- DE: "rail"-
+#8097817	REDUCE cov: 5782 ft: 19650 corp: 7608/332Kb lim: 4096 exec/s: 15602 rss: 666Mb L: 166/3400 MS: 1 EraseBytes-
+#8189195	REDUCE cov: 5782 ft: 19650 corp: 7608/332Kb lim: 4096 exec/s: 15598 rss: 666Mb L: 374/3400 MS: 3 PersAutoDict-ChangeBit-EraseBytes- DE: "rail"-
+#8219211	REDUCE cov: 5782 ft: 19658 corp: 7609/332Kb lim: 4096 exec/s: 15596 rss: 666Mb L: 565/3400 MS: 1 InsertRepeatedBytes-
+#8356397	REDUCE cov: 5783 ft: 19660 corp: 7610/333Kb lim: 4096 exec/s: 15561 rss: 666Mb L: 491/3400 MS: 1 InsertRepeatedBytes-
+#8364678	REDUCE cov: 5783 ft: 19660 corp: 7610/333Kb lim: 4096 exec/s: 15547 rss: 666Mb L: 129/3400 MS: 1 EraseBytes-
+#8376180	REDUCE cov: 5783 ft: 19674 corp: 7611/333Kb lim: 4096 exec/s: 15540 rss: 666Mb L: 478/3400 MS: 2 PersAutoDict-CopyPart- DE: "rail"-
+#8388608	pulse  cov: 5783 ft: 19674 corp: 7611/333Kb lim: 4096 exec/s: 15534 rss: 666Mb
+#8498687	REDUCE cov: 5783 ft: 19674 corp: 7611/333Kb lim: 4096 exec/s: 15536 rss: 666Mb L: 428/3400 MS: 2 PersAutoDict-EraseBytes- DE: "price_msat"-
+#8555135	NEW    cov: 5783 ft: 19675 corp: 7612/334Kb lim: 4096 exec/s: 15526 rss: 666Mb L: 491/3400 MS: 3 ChangeASCIIInt-ChangeBinInt-ChangeASCIIInt-
+#8622946	REDUCE cov: 5783 ft: 19675 corp: 7612/334Kb lim: 4096 exec/s: 15536 rss: 666Mb L: 234/3400 MS: 1 EraseBytes-
+#8711027	REDUCE cov: 5784 ft: 19677 corp: 7613/334Kb lim: 4096 exec/s: 15527 rss: 666Mb L: 429/3400 MS: 1 InsertByte-
+#8763218	NEW    cov: 5785 ft: 19679 corp: 7614/335Kb lim: 4096 exec/s: 15537 rss: 666Mb L: 429/3400 MS: 1 ChangeASCIIInt-
+#8765059	REDUCE cov: 5785 ft: 19679 corp: 7614/335Kb lim: 4096 exec/s: 15540 rss: 666Mb L: 121/3400 MS: 1 EraseBytes-
+#9142065	REDUCE cov: 5785 ft: 19679 corp: 7614/335Kb lim: 4096 exec/s: 15574 rss: 666Mb L: 144/3400 MS: 1 EraseBytes-
+#9154841	REDUCE cov: 5785 ft: 19679 corp: 7614/335Kb lim: 4096 exec/s: 15569 rss: 666Mb L: 36/3400 MS: 1 EraseBytes-
+#9181247	REDUCE cov: 5785 ft: 19679 corp: 7614/335Kb lim: 4096 exec/s: 15561 rss: 666Mb L: 81/3400 MS: 1 EraseBytes-
+#9347052	DONE   cov: 5785 ft: 19679 corp: 7614/335Kb lim: 4096 exec/s: 15552 rss: 666Mb
+###### Recommended dictionary. ######
+"price_msat" # Uses: 569402
+"rail" # Uses: 74231
+###### End of recommended dictionary. ######
+Done 9347052 runs in 601 second(s)
