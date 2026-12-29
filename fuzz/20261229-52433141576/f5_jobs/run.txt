@@ -1,0 +1,40 @@
+   Compiling rustls-pki-types v1.15.1
+   Compiling libfuzzer-sys v0.4.13
+   Compiling aead v0.5.2
+   Compiling matchit v0.8.4
+   Compiling axum v0.8.9
+   Compiling chacha20poly1305 v0.10.1
+   Compiling reqwest v0.13.5
+   Compiling ed25519-dalek v2.2.0
+   Compiling rand v0.8.8
+   Compiling base64 v0.22.1
+   Compiling hex v0.4.3
+   Compiling arbitrary v1.5.0
+   Compiling pcp v0.0.1 (/home/runner/work/pcp/pcp/pcp)
+   Compiling pcp-fuzz v0.0.0 (/home/runner/work/pcp/pcp/pcp/fuzz)
+    Finished `release` profile [optimized + partial debuginfo] target(s) in 1m 46s
+    Finished `release` profile [optimized + partial debuginfo] target(s) in 0.06s
+     Running `fuzz/target/x86_64-unknown-linux-gnu/release/f5_jobs -artifact_prefix=/home/runner/work/pcp/pcp/pcp/fuzz/artifacts/f5_jobs/ -max_total_time=900 -timeout=20 -rss_limit_mb=2048 fuzz/corpus/f5_jobs`
+INFO: Running with entropic power schedule (0xFF, 100).
+INFO: Seed: 4175940518
+INFO: Loaded 1 modules   (1590 inline 8-bit counters): 1590 [0x564bd8d2c970, 0x564bd8d2cfa6), 
+INFO: Loaded 1 PC tables (1590 PCs): 1590 [0x564bd8d2cfa8,0x564bd8d33308), 
+INFO:     3411 files found in fuzz/corpus/f5_jobs
+INFO: -max_len is not provided; libFuzzer will not generate inputs larger than 4096 bytes
+INFO: seed corpus: files: 3411 min: 1b max: 2396b total: 929633b rss: 50Mb
+#2048	pulse  cov: 486 ft: 1475 corp: 398/16Kb exec/s: 49 rss: 84Mb
+#3412	INITED cov: 486 ft: 1560 corp: 425/26Kb exec/s: 81 rss: 166Mb
+#4096	pulse  cov: 486 ft: 1560 corp: 425/26Kb lim: 1791 exec/s: 97 rss: 167Mb
+#8192	pulse  cov: 486 ft: 1560 corp: 425/26Kb lim: 1831 exec/s: 182 rss: 173Mb
+#16384	pulse  cov: 486 ft: 1560 corp: 425/26Kb lim: 1911 exec/s: 244 rss: 186Mb
+#32768	pulse  cov: 486 ft: 1560 corp: 425/26Kb lim: 2073 exec/s: 337 rss: 211Mb
+#34543	REDUCE cov: 486 ft: 1560 corp: 425/26Kb lim: 2095 exec/s: 356 rss: 214Mb L: 401/1781 MS: 1 EraseBytes-
+#62220	REDUCE cov: 486 ft: 1560 corp: 425/26Kb lim: 2370 exec/s: 351 rss: 257Mb L: 66/1781 MS: 2 CopyPart-EraseBytes-
+#65536	pulse  cov: 486 ft: 1560 corp: 425/26Kb lim: 2403 exec/s: 346 rss: 263Mb
+#108458	REDUCE cov: 486 ft: 1560 corp: 425/26Kb lim: 2821 exec/s: 387 rss: 327Mb L: 701/1781 MS: 3 ChangeASCIIInt-ShuffleBytes-EraseBytes-
+#131072	pulse  cov: 486 ft: 1560 corp: 425/26Kb lim: 3041 exec/s: 398 rss: 362Mb
+#144405	REDUCE cov: 486 ft: 1560 corp: 425/26Kb lim: 3173 exec/s: 394 rss: 385Mb L: 299/1781 MS: 2 ChangeASCIIInt-EraseBytes-
+#173766	REDUCE cov: 486 ft: 1560 corp: 425/26Kb lim: 3459 exec/s: 417 rss: 417Mb L: 65/1781 MS: 1 EraseBytes-
+#262144	pulse  cov: 486 ft: 1560 corp: 425/26Kb lim: 4096 exec/s: 416 rss: 431Mb
+#364736	DONE   cov: 486 ft: 1560 corp: 425/26Kb lim: 4096 exec/s: 404 rss: 431Mb
+Done 364736 runs in 902 second(s)
