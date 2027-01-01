@@ -1,0 +1,40 @@
+#4096	pulse  cov: 3700 ft: 12700 corp: 1250/18Kb exec/s: 240 rss: 476Mb
+#8192	pulse  cov: 3752 ft: 13955 corp: 1655/39Kb exec/s: 234 rss: 479Mb
+#11112	INITED cov: 3826 ft: 15193 corp: 1957/182Kb exec/s: 231 rss: 484Mb
+#16384	pulse  cov: 3826 ft: 15193 corp: 1957/182Kb lim: 4096 exec/s: 237 rss: 508Mb
+#17293	REDUCE cov: 3826 ft: 15193 corp: 1957/182Kb lim: 4096 exec/s: 236 rss: 508Mb L: 44/4061 MS: 1 EraseBytes-
+#18846	REDUCE cov: 3826 ft: 15193 corp: 1957/182Kb lim: 4096 exec/s: 238 rss: 508Mb L: 381/4061 MS: 3 ChangeBinInt-InsertByte-EraseBytes-
+#21819	REDUCE cov: 3826 ft: 15193 corp: 1957/182Kb lim: 4096 exec/s: 239 rss: 508Mb L: 1513/4061 MS: 3 InsertByte-CMP-EraseBytes- DE: "\000\000\000\000\000\000\000\004"-
+#25945	REDUCE cov: 3826 ft: 15193 corp: 1957/182Kb lim: 4096 exec/s: 240 rss: 508Mb L: 26/4061 MS: 1 EraseBytes-
+#32768	pulse  cov: 3826 ft: 15193 corp: 1957/182Kb lim: 4096 exec/s: 242 rss: 515Mb
+#36251	REDUCE cov: 3826 ft: 15193 corp: 1957/182Kb lim: 4096 exec/s: 241 rss: 517Mb L: 11/4061 MS: 1 EraseBytes-
+#38875	REDUCE cov: 3826 ft: 15193 corp: 1957/182Kb lim: 4096 exec/s: 241 rss: 520Mb L: 9/4061 MS: 4 EraseBytes-ShuffleBytes-ChangeByte-CrossOver-
+#42566	REDUCE cov: 3826 ft: 15193 corp: 1957/182Kb lim: 4096 exec/s: 240 rss: 521Mb L: 1809/4061 MS: 1 EraseBytes-
+#42942	REDUCE cov: 3826 ft: 15193 corp: 1957/182Kb lim: 4096 exec/s: 241 rss: 522Mb L: 319/4061 MS: 1 EraseBytes-
+#49158	REDUCE cov: 3826 ft: 15193 corp: 1957/182Kb lim: 4096 exec/s: 240 rss: 526Mb L: 15/4061 MS: 1 EraseBytes-
+#51054	REDUCE cov: 3826 ft: 15193 corp: 1957/182Kb lim: 4096 exec/s: 241 rss: 528Mb L: 39/4061 MS: 1 EraseBytes-
+#65536	pulse  cov: 3826 ft: 15193 corp: 1957/182Kb lim: 4096 exec/s: 241 rss: 533Mb
+#66626	REDUCE cov: 3826 ft: 15193 corp: 1957/182Kb lim: 4096 exec/s: 241 rss: 534Mb L: 36/4061 MS: 2 ChangeByte-EraseBytes-
+#67320	REDUCE cov: 3826 ft: 15193 corp: 1957/182Kb lim: 4096 exec/s: 241 rss: 535Mb L: 64/4061 MS: 4 ChangeBinInt-ChangeBit-EraseBytes-CopyPart-
+#67852	REDUCE cov: 3826 ft: 15193 corp: 1957/181Kb lim: 4096 exec/s: 241 rss: 537Mb L: 176/4061 MS: 2 ChangeBinInt-EraseBytes-
+#79230	REDUCE cov: 3826 ft: 15193 corp: 1957/181Kb lim: 4096 exec/s: 241 rss: 540Mb L: 161/4061 MS: 3 ChangeBit-ShuffleBytes-EraseBytes-
+#84666	REDUCE cov: 3826 ft: 15193 corp: 1957/181Kb lim: 4096 exec/s: 241 rss: 542Mb L: 62/4061 MS: 1 EraseBytes-
+#92937	REDUCE cov: 3826 ft: 15193 corp: 1957/181Kb lim: 4096 exec/s: 240 rss: 544Mb L: 98/4061 MS: 1 EraseBytes-
+#95374	REDUCE cov: 3826 ft: 15193 corp: 1957/181Kb lim: 4096 exec/s: 240 rss: 546Mb L: 1014/4061 MS: 2 ShuffleBytes-EraseBytes-
+#99221	REDUCE cov: 3826 ft: 15193 corp: 1957/181Kb lim: 4096 exec/s: 240 rss: 546Mb L: 52/4061 MS: 2 PersAutoDict-EraseBytes- DE: "\000\000\000\000\000\000\000\004"-
+#100542	NEW    cov: 3828 ft: 15195 corp: 1958/181Kb lim: 4096 exec/s: 239 rss: 546Mb L: 19/4061 MS: 1 PersAutoDict- DE: "\000\000\000\000\000\000\000\004"-
+#106833	REDUCE cov: 3828 ft: 15195 corp: 1958/181Kb lim: 4096 exec/s: 239 rss: 548Mb L: 82/4061 MS: 1 EraseBytes-
+#119974	REDUCE cov: 3828 ft: 15195 corp: 1958/181Kb lim: 4096 exec/s: 240 rss: 548Mb L: 43/4061 MS: 1 EraseBytes-
+#121745	REDUCE cov: 3828 ft: 15195 corp: 1958/181Kb lim: 4096 exec/s: 240 rss: 548Mb L: 64/4061 MS: 1 EraseBytes-
+#123651	REDUCE cov: 3828 ft: 15195 corp: 1958/181Kb lim: 4096 exec/s: 240 rss: 548Mb L: 1355/4061 MS: 1 EraseBytes-
+#131072	pulse  cov: 3828 ft: 15195 corp: 1958/181Kb lim: 4096 exec/s: 240 rss: 548Mb
+#131292	NEW    cov: 3828 ft: 15202 corp: 1959/182Kb lim: 4096 exec/s: 240 rss: 548Mb L: 329/4061 MS: 1 CopyPart-
+#132688	REDUCE cov: 3828 ft: 15202 corp: 1959/182Kb lim: 4096 exec/s: 241 rss: 548Mb L: 138/4061 MS: 1 EraseBytes-
+#133389	REDUCE cov: 3828 ft: 15202 corp: 1959/182Kb lim: 4096 exec/s: 241 rss: 548Mb L: 149/4061 MS: 1 EraseBytes-
+#136745	REDUCE cov: 3828 ft: 15202 corp: 1959/182Kb lim: 4096 exec/s: 241 rss: 549Mb L: 123/4061 MS: 1 EraseBytes-
+#143361	REDUCE cov: 3828 ft: 15202 corp: 1959/182Kb lim: 4096 exec/s: 241 rss: 549Mb L: 1822/4061 MS: 1 EraseBytes-
+#145181	DONE   cov: 3828 ft: 15202 corp: 1959/182Kb lim: 4096 exec/s: 241 rss: 549Mb
+###### Recommended dictionary. ######
+"\000\000\000\000\000\000\000\004" # Uses: 10769
+###### End of recommended dictionary. ######
+Done 145181 runs in 601 second(s)
