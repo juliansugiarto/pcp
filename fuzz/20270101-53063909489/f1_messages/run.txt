@@ -1,0 +1,40 @@
+#8965388	NEW    cov: 5881 ft: 19890 corp: 7635/350Kb lim: 4096 exec/s: 18523 rss: 717Mb L: 449/3288 MS: 1 CrossOver-
+#9013295	REDUCE cov: 5881 ft: 19890 corp: 7635/350Kb lim: 4096 exec/s: 18507 rss: 717Mb L: 359/3288 MS: 2 ChangeByte-EraseBytes-
+#9028844	REDUCE cov: 5881 ft: 19890 corp: 7635/349Kb lim: 4096 exec/s: 18501 rss: 717Mb L: 2379/3261 MS: 4 ChangeASCIIInt-InsertByte-ChangeBit-EraseBytes-
+#9102005	REDUCE cov: 5881 ft: 19890 corp: 7635/349Kb lim: 4096 exec/s: 18537 rss: 717Mb L: 45/3261 MS: 1 EraseBytes-
+#9228661	REDUCE cov: 5881 ft: 19890 corp: 7635/349Kb lim: 4096 exec/s: 18531 rss: 717Mb L: 152/3261 MS: 1 EraseBytes-
+#9255708	NEW    cov: 5881 ft: 19891 corp: 7636/351Kb lim: 4096 exec/s: 18511 rss: 717Mb L: 1210/3261 MS: 2 ChangeBit-CopyPart-
+#9305439	REDUCE cov: 5881 ft: 19891 corp: 7636/351Kb lim: 4096 exec/s: 18536 rss: 717Mb L: 87/3261 MS: 1 EraseBytes-
+#9317551	REDUCE cov: 5881 ft: 19891 corp: 7636/351Kb lim: 4096 exec/s: 18523 rss: 717Mb L: 2374/3261 MS: 2 ChangeASCIIInt-EraseBytes-
+#9321958	REDUCE cov: 5881 ft: 19891 corp: 7636/351Kb lim: 4096 exec/s: 18532 rss: 717Mb L: 1187/3261 MS: 2 CopyPart-EraseBytes-
+#9376894	REDUCE cov: 5881 ft: 19891 corp: 7636/351Kb lim: 4096 exec/s: 18531 rss: 717Mb L: 666/3261 MS: 1 EraseBytes-
+#9468030	REDUCE cov: 5881 ft: 19891 corp: 7636/351Kb lim: 4096 exec/s: 18528 rss: 717Mb L: 35/3261 MS: 1 EraseBytes-
+#9689276	REDUCE cov: 5881 ft: 19891 corp: 7636/351Kb lim: 4096 exec/s: 18561 rss: 717Mb L: 40/3261 MS: 1 EraseBytes-
+#9719002	REDUCE cov: 5881 ft: 19891 corp: 7636/351Kb lim: 4096 exec/s: 18547 rss: 717Mb L: 176/3261 MS: 1 EraseBytes-
+#9767604	REDUCE cov: 5881 ft: 19891 corp: 7636/351Kb lim: 4096 exec/s: 18534 rss: 717Mb L: 162/3261 MS: 2 ShuffleBytes-EraseBytes-
+#9835620	NEW    cov: 5881 ft: 19892 corp: 7637/351Kb lim: 4096 exec/s: 18557 rss: 717Mb L: 264/3261 MS: 1 CrossOver-
+#9896216	REDUCE cov: 5881 ft: 19892 corp: 7637/351Kb lim: 4096 exec/s: 18567 rss: 717Mb L: 385/3261 MS: 1 EraseBytes-
+#9968697	REDUCE cov: 5881 ft: 19892 corp: 7637/351Kb lim: 4096 exec/s: 18563 rss: 717Mb L: 45/3261 MS: 1 EraseBytes-
+#10055549	REDUCE cov: 5881 ft: 19892 corp: 7637/351Kb lim: 4096 exec/s: 18552 rss: 717Mb L: 119/3261 MS: 2 ChangeASCIIInt-EraseBytes-
+#10065840	REDUCE cov: 5881 ft: 19892 corp: 7637/351Kb lim: 4096 exec/s: 18571 rss: 717Mb L: 42/3261 MS: 1 EraseBytes-
+#10078501	REDUCE cov: 5881 ft: 19892 corp: 7637/351Kb lim: 4096 exec/s: 18560 rss: 717Mb L: 1631/3261 MS: 1 EraseBytes-
+#10314354	NEW    cov: 5881 ft: 19896 corp: 7638/351Kb lim: 4096 exec/s: 18550 rss: 717Mb L: 393/3261 MS: 3 CMP-ChangeBit-CrossOver- DE: "\377\377\377\373"-
+#10497991	REDUCE cov: 5881 ft: 19896 corp: 7638/351Kb lim: 4096 exec/s: 18580 rss: 717Mb L: 150/3261 MS: 2 CrossOver-EraseBytes-
+#10511606	REDUCE cov: 5882 ft: 19897 corp: 7639/352Kb lim: 4096 exec/s: 18571 rss: 717Mb L: 1054/3261 MS: 5 ChangeBit-EraseBytes-PersAutoDict-ShuffleBytes-PersAutoDict- DE: "backee"-"seller_node"-
+#10643382	REDUCE cov: 5882 ft: 19897 corp: 7639/352Kb lim: 4096 exec/s: 18574 rss: 717Mb L: 319/3261 MS: 1 EraseBytes-
+#10700351	REDUCE cov: 5882 ft: 19897 corp: 7639/352Kb lim: 4096 exec/s: 18576 rss: 717Mb L: 353/3261 MS: 4 ChangeASCIIInt-ChangeASCIIInt-InsertRepeatedBytes-EraseBytes-
+#10709697	REDUCE cov: 5882 ft: 19897 corp: 7639/352Kb lim: 4096 exec/s: 18561 rss: 717Mb L: 148/3261 MS: 1 EraseBytes-
+#10850278	REDUCE cov: 5882 ft: 19897 corp: 7639/352Kb lim: 4096 exec/s: 18579 rss: 717Mb L: 288/3261 MS: 1 EraseBytes-
+#10852254	REDUCE cov: 5882 ft: 19897 corp: 7639/352Kb lim: 4096 exec/s: 18582 rss: 717Mb L: 482/3261 MS: 1 EraseBytes-
+#10871560	REDUCE cov: 5882 ft: 19897 corp: 7639/352Kb lim: 4096 exec/s: 18583 rss: 717Mb L: 27/3261 MS: 1 EraseBytes-
+#10874136	REDUCE cov: 5882 ft: 19897 corp: 7639/352Kb lim: 4096 exec/s: 18588 rss: 717Mb L: 150/3261 MS: 1 EraseBytes-
+#10969598	REDUCE cov: 5882 ft: 19897 corp: 7639/352Kb lim: 4096 exec/s: 18592 rss: 717Mb L: 1176/3261 MS: 2 CrossOver-EraseBytes-
+#11016490	REDUCE cov: 5882 ft: 19897 corp: 7639/352Kb lim: 4096 exec/s: 18577 rss: 717Mb L: 40/3261 MS: 2 CopyPart-EraseBytes-
+#11029301	REDUCE cov: 5882 ft: 19897 corp: 7639/352Kb lim: 4096 exec/s: 18599 rss: 717Mb L: 158/3261 MS: 1 EraseBytes-
+#11163971	DONE   cov: 5882 ft: 19897 corp: 7639/352Kb lim: 4096 exec/s: 18575 rss: 717Mb
+###### Recommended dictionary. ######
+"backee" # Uses: 579929
+"seller_node" # Uses: 319800
+"\377\377\377\373" # Uses: 25596
+###### End of recommended dictionary. ######
+Done 11163971 runs in 601 second(s)
