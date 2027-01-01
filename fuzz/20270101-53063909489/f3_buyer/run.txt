@@ -1,0 +1,40 @@
+#1182297	REDUCE cov: 5042 ft: 12999 corp: 2446/345Kb lim: 4096 exec/s: 1612 rss: 595Mb L: 387/3950 MS: 2 ChangeASCIIInt-EraseBytes-
+#1196088	REDUCE cov: 5042 ft: 12999 corp: 2446/345Kb lim: 4096 exec/s: 1611 rss: 595Mb L: 1343/3950 MS: 1 EraseBytes-
+#1206649	NEW    cov: 5042 ft: 13001 corp: 2447/345Kb lim: 4096 exec/s: 1611 rss: 595Mb L: 256/3950 MS: 1 CopyPart-
+#1208525	REDUCE cov: 5042 ft: 13001 corp: 2447/345Kb lim: 4096 exec/s: 1611 rss: 595Mb L: 73/3950 MS: 1 EraseBytes-
+#1210156	REDUCE cov: 5042 ft: 13001 corp: 2447/345Kb lim: 4096 exec/s: 1611 rss: 595Mb L: 52/3950 MS: 1 EraseBytes-
+#1212212	REDUCE cov: 5042 ft: 13001 corp: 2447/345Kb lim: 4096 exec/s: 1611 rss: 595Mb L: 44/3950 MS: 1 EraseBytes-
+#1241958	REDUCE cov: 5042 ft: 13001 corp: 2447/345Kb lim: 4096 exec/s: 1610 rss: 600Mb L: 41/3950 MS: 1 EraseBytes-
+#1244634	REDUCE cov: 5042 ft: 13001 corp: 2447/345Kb lim: 4096 exec/s: 1610 rss: 600Mb L: 67/3950 MS: 1 EraseBytes-
+#1257005	REDUCE cov: 5042 ft: 13001 corp: 2447/345Kb lim: 4096 exec/s: 1611 rss: 600Mb L: 489/3950 MS: 1 EraseBytes-
+#1278481	REDUCE cov: 5042 ft: 13001 corp: 2447/345Kb lim: 4096 exec/s: 1610 rss: 600Mb L: 202/3950 MS: 1 EraseBytes-
+#1285897	REDUCE cov: 5042 ft: 13001 corp: 2447/345Kb lim: 4096 exec/s: 1609 rss: 600Mb L: 160/3950 MS: 1 EraseBytes-
+#1288048	REDUCE cov: 5042 ft: 13001 corp: 2447/345Kb lim: 4096 exec/s: 1610 rss: 600Mb L: 44/3950 MS: 1 EraseBytes-
+#1299944	REDUCE cov: 5042 ft: 13001 corp: 2447/345Kb lim: 4096 exec/s: 1608 rss: 600Mb L: 144/3950 MS: 1 EraseBytes-
+#1314035	REDUCE cov: 5042 ft: 13001 corp: 2447/345Kb lim: 4096 exec/s: 1608 rss: 600Mb L: 1112/3950 MS: 1 EraseBytes-
+#1316432	REDUCE cov: 5042 ft: 13001 corp: 2447/345Kb lim: 4096 exec/s: 1609 rss: 600Mb L: 51/3950 MS: 2 InsertByte-EraseBytes-
+#1318468	REDUCE cov: 5042 ft: 13001 corp: 2447/345Kb lim: 4096 exec/s: 1607 rss: 600Mb L: 949/3950 MS: 1 EraseBytes-
+#1320114	REDUCE cov: 5042 ft: 13001 corp: 2447/345Kb lim: 4096 exec/s: 1607 rss: 600Mb L: 21/3950 MS: 1 EraseBytes-
+#1321771	REDUCE cov: 5042 ft: 13001 corp: 2447/345Kb lim: 4096 exec/s: 1607 rss: 600Mb L: 1612/3950 MS: 2 ChangeBinInt-EraseBytes-
+#1351023	REDUCE cov: 5042 ft: 13001 corp: 2447/345Kb lim: 4096 exec/s: 1606 rss: 606Mb L: 543/3950 MS: 2 ShuffleBytes-EraseBytes-
+#1357540	REDUCE cov: 5042 ft: 13001 corp: 2447/345Kb lim: 4096 exec/s: 1606 rss: 606Mb L: 7/3950 MS: 2 ShuffleBytes-EraseBytes-
+#1367222	REDUCE cov: 5042 ft: 13001 corp: 2447/345Kb lim: 4096 exec/s: 1606 rss: 606Mb L: 926/3950 MS: 2 InsertRepeatedBytes-EraseBytes-
+#1367338	REDUCE cov: 5042 ft: 13001 corp: 2447/345Kb lim: 4096 exec/s: 1606 rss: 606Mb L: 975/3950 MS: 1 EraseBytes-
+#1370035	REDUCE cov: 5042 ft: 13001 corp: 2447/345Kb lim: 4096 exec/s: 1606 rss: 606Mb L: 592/3950 MS: 2 ChangeASCIIInt-EraseBytes-
+#1376251	REDUCE cov: 5042 ft: 13001 corp: 2447/345Kb lim: 4096 exec/s: 1605 rss: 606Mb L: 1576/3950 MS: 1 EraseBytes-
+#1387847	REDUCE cov: 5042 ft: 13001 corp: 2447/345Kb lim: 4096 exec/s: 1606 rss: 606Mb L: 1410/3950 MS: 1 EraseBytes-
+#1390608	REDUCE cov: 5042 ft: 13001 corp: 2447/345Kb lim: 4096 exec/s: 1605 rss: 606Mb L: 1238/3950 MS: 1 EraseBytes-
+#1392110	REDUCE cov: 5042 ft: 13001 corp: 2447/345Kb lim: 4096 exec/s: 1605 rss: 606Mb L: 612/3950 MS: 2 ChangeASCIIInt-EraseBytes-
+#1412555	REDUCE cov: 5042 ft: 13001 corp: 2447/345Kb lim: 4096 exec/s: 1605 rss: 608Mb L: 70/3950 MS: 5 EraseBytes-ShuffleBytes-CopyPart-ShuffleBytes-EraseBytes-
+#1416061	REDUCE cov: 5042 ft: 13001 corp: 2447/345Kb lim: 4096 exec/s: 1605 rss: 608Mb L: 364/3950 MS: 1 EraseBytes-
+#1429032	REDUCE cov: 5042 ft: 13001 corp: 2447/345Kb lim: 4096 exec/s: 1605 rss: 608Mb L: 539/3950 MS: 1 EraseBytes-
+#1434318	REDUCE cov: 5042 ft: 13001 corp: 2447/345Kb lim: 4096 exec/s: 1604 rss: 608Mb L: 61/3950 MS: 1 EraseBytes-
+#1435357	REDUCE cov: 5042 ft: 13001 corp: 2447/344Kb lim: 4096 exec/s: 1603 rss: 608Mb L: 240/3950 MS: 4 CopyPart-CopyPart-ChangeASCIIInt-EraseBytes-
+#1440763	REDUCE cov: 5042 ft: 13001 corp: 2447/344Kb lim: 4096 exec/s: 1604 rss: 608Mb L: 66/3950 MS: 1 EraseBytes-
+#1444393	DONE   cov: 5042 ft: 13001 corp: 2447/344Kb lim: 4096 exec/s: 1603 rss: 608Mb
+###### Recommended dictionary. ######
+"\227\177\346\212\357\33264Q\326Rn5\230\227\\\030\363\237\2439\232y.\026e\003\031D\2176\276" # Uses: 79500
+"\001\000\021\000" # Uses: 20485
+"d\000\000\000" # Uses: 10527
+###### End of recommended dictionary. ######
+Done 1444393 runs in 901 second(s)
