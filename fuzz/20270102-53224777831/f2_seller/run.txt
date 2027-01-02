@@ -1,0 +1,40 @@
+#180400	NEW    cov: 3844 ft: 15290 corp: 1959/184Kb lim: 4096 exec/s: 473 rss: 534Mb L: 65/4061 MS: 2 CopyPart-CopyPart-
+#182206	REDUCE cov: 3844 ft: 15290 corp: 1959/184Kb lim: 4096 exec/s: 473 rss: 535Mb L: 152/4061 MS: 1 EraseBytes-
+#193768	REDUCE cov: 3844 ft: 15290 corp: 1959/184Kb lim: 4096 exec/s: 473 rss: 535Mb L: 32/4061 MS: 2 ChangeByte-EraseBytes-
+#200605	REDUCE cov: 3844 ft: 15290 corp: 1959/184Kb lim: 4096 exec/s: 474 rss: 535Mb L: 10/4061 MS: 2 ChangeByte-EraseBytes-
+#205943	REDUCE cov: 3844 ft: 15290 corp: 1959/184Kb lim: 4096 exec/s: 473 rss: 535Mb L: 30/4061 MS: 3 ChangeByte-CopyPart-EraseBytes-
+#210079	REDUCE cov: 3844 ft: 15290 corp: 1959/184Kb lim: 4096 exec/s: 474 rss: 535Mb L: 137/4061 MS: 1 EraseBytes-
+#210640	REDUCE cov: 3844 ft: 15290 corp: 1959/184Kb lim: 4096 exec/s: 474 rss: 535Mb L: 574/4061 MS: 1 EraseBytes-
+#210861	REDUCE cov: 3844 ft: 15290 corp: 1959/184Kb lim: 4096 exec/s: 473 rss: 535Mb L: 136/4061 MS: 1 EraseBytes-
+#220491	REDUCE cov: 3844 ft: 15290 corp: 1959/184Kb lim: 4096 exec/s: 475 rss: 535Mb L: 4013/4013 MS: 4 EraseBytes-ShuffleBytes-ShuffleBytes-CopyPart-
+#222299	REDUCE cov: 3844 ft: 15290 corp: 1959/184Kb lim: 4096 exec/s: 474 rss: 535Mb L: 93/4013 MS: 3 ChangeASCIIInt-ChangeBit-EraseBytes-
+#222431	REDUCE cov: 3844 ft: 15290 corp: 1959/184Kb lim: 4096 exec/s: 474 rss: 535Mb L: 425/4013 MS: 2 CMP-EraseBytes- DE: "input_c"-
+#227192	REDUCE cov: 3844 ft: 15290 corp: 1959/184Kb lim: 4096 exec/s: 474 rss: 535Mb L: 136/4013 MS: 1 EraseBytes-
+#231373	REDUCE cov: 3844 ft: 15290 corp: 1959/184Kb lim: 4096 exec/s: 474 rss: 535Mb L: 324/4013 MS: 1 EraseBytes-
+#231484	REDUCE cov: 3844 ft: 15290 corp: 1959/184Kb lim: 4096 exec/s: 474 rss: 535Mb L: 342/4013 MS: 1 EraseBytes-
+#233105	REDUCE cov: 3844 ft: 15290 corp: 1959/184Kb lim: 4096 exec/s: 473 rss: 535Mb L: 28/4013 MS: 1 EraseBytes-
+#236377	REDUCE cov: 3844 ft: 15290 corp: 1959/184Kb lim: 4096 exec/s: 473 rss: 535Mb L: 1347/4013 MS: 2 ChangeBit-EraseBytes-
+#237824	REDUCE cov: 3844 ft: 15290 corp: 1959/184Kb lim: 4096 exec/s: 473 rss: 535Mb L: 62/4013 MS: 2 ChangeByte-EraseBytes-
+#244310	REDUCE cov: 3844 ft: 15290 corp: 1959/184Kb lim: 4096 exec/s: 473 rss: 535Mb L: 74/4013 MS: 1 EraseBytes-
+#248536	REDUCE cov: 3844 ft: 15290 corp: 1959/184Kb lim: 4096 exec/s: 474 rss: 535Mb L: 38/4013 MS: 1 EraseBytes-
+#250977	REDUCE cov: 3844 ft: 15290 corp: 1959/184Kb lim: 4096 exec/s: 474 rss: 535Mb L: 211/4013 MS: 1 EraseBytes-
+#251378	REDUCE cov: 3844 ft: 15290 corp: 1959/184Kb lim: 4096 exec/s: 474 rss: 535Mb L: 890/4013 MS: 1 EraseBytes-
+#251550	REDUCE cov: 3844 ft: 15290 corp: 1959/184Kb lim: 4096 exec/s: 474 rss: 535Mb L: 238/4013 MS: 2 ShuffleBytes-EraseBytes-
+#252121	REDUCE cov: 3844 ft: 15290 corp: 1959/184Kb lim: 4096 exec/s: 473 rss: 535Mb L: 49/4013 MS: 1 EraseBytes-
+#252917	NEW    cov: 3844 ft: 15291 corp: 1960/184Kb lim: 4096 exec/s: 474 rss: 535Mb L: 173/4013 MS: 1 CopyPart-
+#261728	REDUCE cov: 3844 ft: 15291 corp: 1960/184Kb lim: 4096 exec/s: 475 rss: 535Mb L: 120/4013 MS: 1 EraseBytes-
+#262144	pulse  cov: 3844 ft: 15291 corp: 1960/184Kb lim: 4096 exec/s: 474 rss: 535Mb
+#266429	REDUCE cov: 3844 ft: 15291 corp: 1960/184Kb lim: 4096 exec/s: 475 rss: 535Mb L: 95/4013 MS: 1 EraseBytes-
+#269975	REDUCE cov: 3844 ft: 15291 corp: 1960/184Kb lim: 4096 exec/s: 475 rss: 535Mb L: 48/4013 MS: 1 EraseBytes-
+#270356	REDUCE cov: 3844 ft: 15291 corp: 1960/184Kb lim: 4096 exec/s: 475 rss: 535Mb L: 652/4013 MS: 1 EraseBytes-
+#277837	REDUCE cov: 3844 ft: 15291 corp: 1960/184Kb lim: 4096 exec/s: 475 rss: 535Mb L: 42/4013 MS: 1 EraseBytes-
+#277848	REDUCE cov: 3844 ft: 15291 corp: 1960/184Kb lim: 4096 exec/s: 475 rss: 535Mb L: 396/4013 MS: 1 EraseBytes-
+#279234	REDUCE cov: 3844 ft: 15291 corp: 1960/184Kb lim: 4096 exec/s: 475 rss: 535Mb L: 119/4013 MS: 1 EraseBytes-
+#284116	REDUCE cov: 3844 ft: 15291 corp: 1960/184Kb lim: 4096 exec/s: 475 rss: 535Mb L: 199/4013 MS: 2 ChangeASCIIInt-EraseBytes-
+#285431	DONE   cov: 3844 ft: 15291 corp: 1960/184Kb lim: 4096 exec/s: 474 rss: 535Mb
+###### Recommended dictionary. ######
+"per_d" # Uses: 12020
+"version" # Uses: 5927
+"input_c" # Uses: 1801
+###### End of recommended dictionary. ######
+Done 285431 runs in 601 second(s)
